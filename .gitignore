@@ -1,0 +1,18 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+login.txt
+*.jks
+*.keystore
+key.properties
+
+# Local browser automation artifacts
+.playwright-mcp/
+
+# Local workout databases and backups
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3

@@ -1,0 +1,2692 @@
+<svg width="393" xmlns="http://www.w3.org/2000/svg" height="852" viewBox="2580 0 393 852" style="-webkit-print-color-adjust::exact" xmlns:xlink="http://www.w3.org/1999/xlink" fill="none" version="1.1">
+  <style>
+  </style>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b47fba850">
+    <defs>
+      <clipPath id="frame-clip-d6a9616b-c881-80e2-8008-e05b47fba850-render-207977" class="frame-clip frame-clip-def">
+        <rect rx="0" ry="0" x="2580" y="0" width="393" height="852" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)">
+        </rect>
+      </clipPath>
+    </defs>
+    <g class="frame-container-wrapper">
+      <g class="frame-container-blur">
+        <g class="frame-container-shadows">
+          <g clip-path="url(#frame-clip-d6a9616b-c881-80e2-8008-e05b47fba850-render-207977)" fill="none">
+            <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b47fba850">
+              <rect rx="0" ry="0" x="2580" y="0" width="393" height="852" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="frame-background" style="fill:#f5f5f0;fill-opacity:1">
+              </rect>
+            </g>
+            <g class="frame-children">
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b480f20f4">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2600" y="7" width="98" height="11" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="97.453125" height="13" id="fill-0-render-207978-0">
+                      <g>
+                        <rect width="97.453125" height="13" style="fill:#77827c;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b480f20f4">
+                    <text x="2600" y="18" dominant-baseline="ideographic" textLength="97.453125" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:9px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">07 / TEMPLATE EDITOR</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b482d3446">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2602" y="26" width="21" height="12" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="20.109375" height="14" id="fill-0-render-207979-0">
+                      <g>
+                        <rect width="20.109375" height="14" style="fill:#17211e;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b482d3446">
+                    <text x="2602" y="39" dominant-baseline="ideographic" textLength="20.109375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#17211e;fill-opacity:1">9:41</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b484bb80d">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2906" y="26" width="24" height="12" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="23.78125" height="14" id="fill-0-render-207980-0">
+                      <g>
+                        <rect width="23.78125" height="14" style="fill:#17211e;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b484bb80d">
+                    <text x="2906" y="39" dominant-baseline="ideographic" textLength="23.78125" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#17211e;fill-opacity:1">● ● ▰</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4869e7d8">
+                <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4869e7d8">
+                  <ellipse cx="2612" cy="68" rx="12" ry="12" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:#d7ff59;fill-opacity:1">
+                  </ellipse>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b487db67a">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2607.71875" y="59.5" width="9" height="18" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="8.550003051757812" height="20" id="fill-0-render-207982-0">
+                      <g>
+                        <rect width="8.550003051757812" height="20" style="fill:#17211e;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b487db67a">
+                    <text x="2607.71875" y="78.5" dominant-baseline="ideographic" textLength="8.550003051757812" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:800;white-space:pre;font-size:15px;text-decoration:none;direction:ltr;fill:#17211e;fill-opacity:1">+</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b489c01ab">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2636" y="57" width="136" height="27" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="135.0625" height="30" id="fill-0-render-207983-0">
+                      <g>
+                        <rect width="135.0625" height="30" style="fill:#17211e;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b489c01ab">
+                    <text x="2636" y="85" dominant-baseline="ideographic" textLength="135.0625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:800;white-space:pre;font-size:22px;text-decoration:none;direction:ltr;fill:#17211e;fill-opacity:1">New session</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b48ba6802">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2637" y="84" width="110" height="10" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="109.625" height="11" id="fill-0-render-207984-0">
+                      <g>
+                        <rect width="109.625" height="11" style="fill:#77827c;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b48ba6802">
+                    <text x="2637" y="94" dominant-baseline="ideographic" textLength="109.625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">CREATE A REPEATABLE PLAN</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b48d99230">
+                <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b48d99230">
+                  <ellipse cx="2938" cy="71" rx="16" ry="16" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:#183c35;fill-opacity:1">
+                  </ellipse>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b48ee4537">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2933.9765625" y="64.5" width="9" height="15" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="8.050003051757812" height="17" id="fill-0-render-207986-0">
+                      <g>
+                        <rect width="8.050003051757812" height="17" style="fill:#d7ff59;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b48ee4537">
+                    <text x="2933.9765625" y="80.19999694824219" dominant-baseline="ideographic" textLength="8.050003051757812" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#d7ff59;fill-opacity:1">A</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b490ed4f5">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2600" y="114" width="21" height="10" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="20.90625" height="11" id="fill-0-render-207987-0">
+                      <g>
+                        <rect width="20.90625" height="11" style="fill:#77827c;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b490ed4f5">
+                    <text x="2600" y="124" dominant-baseline="ideographic" textLength="20.90625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">TITLE</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b492ff7d4">
+                <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b492ff7d4">
+                  <rect rx="11" ry="11" x="2600" y="131" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="353" height="40" style="fill:#ffffff;fill-opacity:1">
+                  </rect>
+                </g>
+                <g id="strokes-23ec9847-60af-805d-8008-e083cceca6e6-d6a9616b-c881-80e2-8008-e05b492ff7d4" class="strokes">
+                  <g class="stroke-shape">
+                    <rect rx="11" ry="11" x="2600" y="131" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="353" height="40" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0;stroke-opacity:1">
+                    </rect>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b49489eba">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2613" y="144" width="82" height="12" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="81.875" height="14" id="fill-0-render-207989-0">
+                      <g>
+                        <rect width="81.875" height="14" style="fill:#77827c;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b49489eba">
+                    <text x="2613" y="157" dominant-baseline="ideographic" textLength="81.875" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">e.g. Upper Body A</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b49681de7">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2600" y="180" width="53" height="10" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="52.875" height="11" id="fill-0-render-207990-0">
+                      <g>
+                        <rect width="52.875" height="11" style="fill:#77827c;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b49681de7">
+                    <text x="2600" y="190" dominant-baseline="ideographic" textLength="52.875" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">DESCRIPTION</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4988a404">
+                <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4988a404">
+                  <rect rx="11" ry="11" x="2600" y="197" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="353" height="40" style="fill:#ffffff;fill-opacity:1">
+                  </rect>
+                </g>
+                <g id="strokes-23ec9847-60af-805d-8008-e083ccf3b332-d6a9616b-c881-80e2-8008-e05b4988a404" class="strokes">
+                  <g class="stroke-shape">
+                    <rect rx="11" ry="11" x="2600" y="197" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="353" height="40" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0;stroke-opacity:1">
+                    </rect>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b49a2272c">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2613" y="210" width="78" height="12" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="77.109375" height="14" id="fill-0-render-207992-0">
+                      <g>
+                        <rect width="77.109375" height="14" style="fill:#77827c;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b49a2272c">
+                    <text x="2613" y="223" dominant-baseline="ideographic" textLength="77.109375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">Add a short note</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b49c46390">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2600" y="244" width="43" height="10" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="42.984375" height="11" id="fill-0-render-207993-0">
+                      <g>
+                        <rect width="42.984375" height="11" style="fill:#77827c;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b49c46390">
+                    <text x="2600" y="254" dominant-baseline="ideographic" textLength="42.984375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">EXERCISES</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b49e4e1cf">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2894" y="244" width="34" height="10" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="33.234375" height="11" id="fill-0-render-207994-0">
+                      <g>
+                        <rect width="33.234375" height="11" style="fill:#183c35;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b49e4e1cf">
+                    <text x="2894" y="254" dominant-baseline="ideographic" textLength="33.234375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#183c35;fill-opacity:1">2 ADDED</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4a053759">
+                <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4a053759">
+                  <rect rx="14" ry="14" x="2600" y="263" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="353" height="165" style="fill:#ffffff;fill-opacity:1">
+                  </rect>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4a1c58c4">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="276" width="200" height="14" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="123.08332824707031" height="15" id="fill-0-render-207996-0">
+                      <g>
+                        <rect width="123.08332824707031" height="15" style="fill:#17211e;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4a1c58c4">
+                    <text x="2614" y="290.1000061035156" dominant-baseline="ideographic" textLength="123.08332824707031" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:11px;text-decoration:none;direction:ltr;fill:#17211e;fill-opacity:1">01 Barbell bench press</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4a3d2388">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="296" width="24" height="9" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="23.125" height="9" id="fill-0-render-207997-0">
+                      <g>
+                        <rect width="23.125" height="9" style="fill:#77827c;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4a3d2388">
+                    <text x="2614" y="304" dominant-baseline="ideographic" textLength="23.125" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:7px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">CHEST</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4a5d23a3">
+                <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4a5d23a3">
+                  <rect rx="0" ry="0" x="2614" y="316" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="325" height="1" style="fill:#e2e7e0;fill-opacity:1">
+                  </rect>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4ad28b6a">
+                <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4ad28b6a">
+                  <rect rx="10" ry="10" x="2600" y="437" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="353" height="41" style="fill:#f1e8db;fill-opacity:1">
+                  </rect>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4ae9ef6e">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2613" y="432" width="166" height="10" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="165.8125" height="11" id="fill-0-render-208000-0">
+                      <g>
+                        <rect width="165.8125" height="11" style="fill:#17211e;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4ae9ef6e">
+                    <text x="2613" y="442" dominant-baseline="ideographic" textLength="165.8125" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#17211e;fill-opacity:1">✎ Notes · controlled tempo on the way down</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4b0aea88">
+                <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4b0aea88">
+                  <rect rx="12" ry="12" x="2600" y="488" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="353" height="168" style="fill:#ffffff;fill-opacity:1">
+                  </rect>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4b264fa5">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="500" width="280" height="12" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="127.13333129882812" height="14" id="fill-0-render-208002-0">
+                      <g>
+                        <rect width="127.13333129882812" height="14" style="fill:#17211e;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4b264fa5">
+                    <text x="2614" y="513" dominant-baseline="ideographic" textLength="127.13333129882812" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#17211e;fill-opacity:1">02 Incline dumbbell press</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4b6cb447">
+                <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4b6cb447">
+                  <rect rx="10" ry="10" x="2600" y="666" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="164" height="36" style="fill:#e9efe8;fill-opacity:1">
+                  </rect>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4b85d182">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2613" y="677" width="130" height="10" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="46.28334045410156" height="11" id="fill-0-render-208004-0">
+                      <g>
+                        <rect width="46.28334045410156" height="11" style="fill:#183c35;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4b85d182">
+                    <text x="2613" y="687.3000030517578" dominant-baseline="ideographic" textLength="46.28334045410156" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#183c35;fill-opacity:1">+ Add break</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4ba8583c">
+                <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4ba8583c">
+                  <rect rx="10" ry="10" x="2773" y="532" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="180" height="36" style="fill:#ffffff;fill-opacity:1">
+                  </rect>
+                </g>
+                <g id="strokes-23ec9847-60af-805d-8008-e083cd105fdf-d6a9616b-c881-80e2-8008-e05b4ba8583c" class="strokes">
+                  <g class="stroke-shape">
+                    <rect rx="10" ry="10" x="2773" y="532" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="180" height="36" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0;stroke-opacity:1">
+                    </rect>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4bc3401c">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2787" y="543" width="129.9999999999991" height="10" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="57.33332824707031" height="11" id="fill-0-render-208006-0">
+                      <g>
+                        <rect width="57.33332824707031" height="11" style="fill:#17211e;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4bc3401c">
+                    <text x="2787" y="553.3000030517578" dominant-baseline="ideographic" textLength="57.33332824707031" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#17211e;fill-opacity:1">+ Add exercise</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4be4275f">
+                <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4be4275f">
+                  <rect rx="13" ry="13" x="2600" y="724" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="215" height="43" style="fill:#183c35;fill-opacity:1">
+                  </rect>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4bfba679">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="737" width="187" height="14" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="69.26666259765625" height="15" id="fill-0-render-208008-0">
+                      <g>
+                        <rect width="69.26666259765625" height="15" style="fill:#ffffff;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4bfba679">
+                    <text x="2672.866668701172" y="751.1000061035156" dominant-baseline="ideographic" textLength="69.26666259765625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:11px;text-decoration:none;direction:ltr;fill:#ffffff;fill-opacity:1">Save session</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4c1d264e">
+                <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4c1d264e">
+                  <rect rx="12" ry="12" x="2825" y="724" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="128" height="43" style="fill:#ffffff;fill-opacity:1">
+                  </rect>
+                </g>
+                <g id="strokes-23ec9847-60af-805d-8008-e083cd18c9d9-d6a9616b-c881-80e2-8008-e05b4c1d264e" class="strokes">
+                  <g class="stroke-shape">
+                    <rect rx="12" ry="12" x="2825" y="724" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="128" height="43" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0;stroke-opacity:1">
+                    </rect>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4c36fa6e">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2844" y="740" width="90" height="11" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="33.01666259765625" height="13" id="fill-0-render-208010-0">
+                      <g>
+                        <rect width="33.01666259765625" height="13" style="fill:#77827c;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4c36fa6e">
+                    <text x="2872.4833374023438" y="751.8999938964844" dominant-baseline="ideographic" textLength="33.01666259765625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:9px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">Discard</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4c57f6b9">
+                <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4c57f6b9">
+                  <rect rx="0" ry="0" x="2598" y="780" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="357" height="1" style="fill:#e2e7e0;fill-opacity:1">
+                  </rect>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4c6db763">
+                <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4c6db763">
+                  <ellipse cx="2635.3" cy="802.5" rx="9.5" ry="9.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:#e9efe8;fill-opacity:1">
+                  </ellipse>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4ca36007">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2603.3" y="818" width="64" height="10" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="29.23333740234375" height="11" id="fill-0-render-208013-0">
+                      <g>
+                        <rect width="29.23333740234375" height="11" style="fill:#77827c;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4ca36007">
+                    <text x="2620.6833312988283" y="828.3000030517578" dominant-baseline="ideographic" textLength="29.23333740234375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">Current</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4cc4b682">
+                <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4cc4b682">
+                  <ellipse cx="2705.9" cy="802.5" rx="9.5" ry="9.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:#d7ff59;fill-opacity:1">
+                  </ellipse>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4cfcfd3e">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2688.2671875" y="818" width="36" height="10" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="35.265625" height="11" id="fill-0-render-208015-0">
+                      <g>
+                        <rect width="35.265625" height="11" style="fill:#17211e;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4cfcfd3e">
+                    <text x="2688.2671875" y="828" dominant-baseline="ideographic" textLength="35.265625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#17211e;fill-opacity:1">Sessions</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4d1fd03b">
+                <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4d1fd03b">
+                  <ellipse cx="2776.5" cy="802.5" rx="9.5" ry="9.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:#e9efe8;fill-opacity:1">
+                  </ellipse>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4d590f0a">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2763.0234375" y="818" width="27" height="10" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="26.953125" height="11" id="fill-0-render-208017-0">
+                      <g>
+                        <rect width="26.953125" height="11" style="fill:#77827c;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4d590f0a">
+                    <text x="2763.0234375" y="828" dominant-baseline="ideographic" textLength="26.953125" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">History</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4d7cbd74">
+                <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4d7cbd74">
+                  <ellipse cx="2847.1" cy="802.5" rx="9.5" ry="9.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:#e9efe8;fill-opacity:1">
+                  </ellipse>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4db68516">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2829.13125" y="818" width="36" height="10" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="35.9375" height="11" id="fill-0-render-208019-0">
+                      <g>
+                        <rect width="35.9375" height="11" style="fill:#77827c;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4db68516">
+                    <text x="2829.13125" y="828" dominant-baseline="ideographic" textLength="35.9375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">Exercises</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4dda1554">
+                <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4dda1554">
+                  <ellipse cx="2917.7" cy="802.5" rx="9.5" ry="9.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:#e9efe8;fill-opacity:1">
+                  </ellipse>
+                </g>
+              </g>
+              <g id="shape-d6a9616b-c881-80e2-8008-e05b4e13d105">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2901.825" y="818" width="32" height="10" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="31.75" height="11" id="fill-0-render-208021-0">
+                      <g>
+                        <rect width="31.75" height="11" style="fill:#77827c;fill-opacity:1">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4e13d105">
+                    <text x="2901.825" y="828" dominant-baseline="ideographic" textLength="31.75" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">Settings</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e061659be1d3" style="fill:#000000" width="20" height="20" rx="0" ry="0">
+                <g id="shape-23ec9847-60af-805d-8008-e061659c4f9a" style="display:none">
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e061659c4f9a">
+                    <rect rx="0" ry="0" x="2625.3" y="792.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="20" height="20" fill="none" style="fill:none">
+                    </rect>
+                  </g>
+                </g>
+                <g id="shape-23ec9847-60af-805d-8008-e061659c99e2">
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e061659c99e2">
+                    <path d="M2627.800048828125,801.25L2635.300048828125,795L2642.800048828125,801.25M2629.88330078125,800.4166870117188L2629.88330078125,810L2640.716796875,810L2640.716796875,800.4166870117188M2633.216796875,810L2633.216796875,804.1666870117188L2637.38330078125,804.1666870117188L2637.38330078125,810" fill="none" stroke-linecap="round" stroke-linejoin="round" style="fill:none">
+                    </path>
+                  </g>
+                  <g fill="none" stroke-linecap="round" stroke-linejoin="round" id="strokes-23ec9847-60af-805d-8008-e083cd37a5be-23ec9847-60af-805d-8008-e061659c99e2" class="strokes">
+                    <g class="stroke-shape">
+                      <path d="M2627.800048828125,801.25L2635.300048828125,795L2642.800048828125,801.25M2629.88330078125,800.4166870117188L2629.88330078125,810L2640.716796875,810L2640.716796875,800.4166870117188M2633.216796875,810L2633.216796875,804.1666870117188L2637.38330078125,804.1666870117188L2637.38330078125,810" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1;stroke-linecap:round">
+                      </path>
+                    </g>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e06165a2e7a6" style="fill:#000000" width="20" height="20" rx="0" ry="0">
+                <g id="shape-23ec9847-60af-805d-8008-e06165a334a2" style="display:none">
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165a334a2">
+                    <rect rx="0" ry="0" x="2695.9" y="792.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="20" height="20" fill="none" style="fill:none">
+                    </rect>
+                  </g>
+                </g>
+                <g id="shape-23ec9847-60af-805d-8008-e06165a3758c" style="fill:#000000" rx="0" ry="0">
+                  <g id="shape-23ec9847-60af-805d-8008-e06165a3758d">
+                    <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165a3758d">
+                      <rect rx="2" ry="2" x="2699.2333333333336" y="796.25" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="13.33333333333303" height="12.5" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+                      </rect>
+                    </g>
+                    <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083cd3f562f-23ec9847-60af-805d-8008-e06165a3758d" class="strokes">
+                      <g class="stroke-shape">
+                        <rect rx="2" ry="2" x="2699.2333333333336" y="796.25" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="13.33333333333303" height="12.5" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1">
+                        </rect>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="shape-23ec9847-60af-805d-8008-e06165a3758e">
+                    <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165a3758e">
+                      <path d="M2702.566650390625,800L2709.233154296875,800M2702.566650390625,802.5L2709.233154296875,802.5M2702.566650390625,805L2709.233154296875,805" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+                      </path>
+                    </g>
+                    <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083cd41c04c-23ec9847-60af-805d-8008-e06165a3758e" class="strokes">
+                      <g class="stroke-shape">
+                        <path d="M2702.566650390625,800L2709.233154296875,800M2702.566650390625,802.5L2709.233154296875,802.5M2702.566650390625,805L2709.233154296875,805" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1;stroke-linecap:round">
+                        </path>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e06165aaa40b" style="fill:#000000" width="20" height="20" rx="0" ry="0">
+                <g id="shape-23ec9847-60af-805d-8008-e06165ab3166" style="display:none">
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165ab3166">
+                    <rect rx="0" ry="0" x="2766.5" y="792.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="20" height="20" fill="none" style="fill:none">
+                    </rect>
+                  </g>
+                </g>
+                <g id="shape-23ec9847-60af-805d-8008-e06165ab3167" style="fill:#000000" rx="0" ry="0">
+                  <g id="shape-23ec9847-60af-805d-8008-e06165ab3168">
+                    <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165ab3168">
+                      <ellipse cx="2776.5" cy="802.5" rx="7.0833333333332575" ry="7.083333333333314" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+                      </ellipse>
+                    </g>
+                    <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083cd49aaad-23ec9847-60af-805d-8008-e06165ab3168" class="strokes">
+                      <g class="stroke-shape">
+                        <ellipse cx="2776.5" cy="802.5" rx="7.0833333333332575" ry="7.083333333333314" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1">
+                        </ellipse>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="shape-23ec9847-60af-805d-8008-e06165ab584c">
+                    <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165ab584c">
+                      <path d="M2776.5,798.3333129882812L2776.5,802.5L2779.416748046875,804.1666870117188" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+                      </path>
+                    </g>
+                    <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083cd4c3dbf-23ec9847-60af-805d-8008-e06165ab584c" class="strokes">
+                      <g class="stroke-shape">
+                        <path d="M2776.5,798.3333129882812L2776.5,802.5L2779.416748046875,804.1666870117188" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1;stroke-linecap:round">
+                        </path>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e06165b411b3" style="fill:#000000" width="20" height="20" rx="0" ry="0">
+                <g id="shape-23ec9847-60af-805d-8008-e06165b49ddf" style="display:none">
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165b49ddf">
+                    <rect rx="0" ry="0" x="2837.1" y="792.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="20" height="20" fill="none" style="fill:none">
+                    </rect>
+                  </g>
+                </g>
+                <g id="shape-23ec9847-60af-805d-8008-e06165b49de0">
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165b49de0">
+                    <path d="M2839.60009765625,800.8333129882812L2839.60009765625,804.1666870117188M2842.10009765625,799.1666870117188L2842.10009765625,805.8333129882812M2852.10009765625,799.1666870117188L2852.10009765625,805.8333129882812M2854.60009765625,800.8333129882812L2854.60009765625,804.1666870117188M2842.10009765625,802.5L2852.10009765625,802.5" fill="none" stroke-linecap="round" stroke-linejoin="round" style="fill:none">
+                    </path>
+                  </g>
+                  <g fill="none" stroke-linecap="round" stroke-linejoin="round" id="strokes-23ec9847-60af-805d-8008-e083cd51da5d-23ec9847-60af-805d-8008-e06165b49de0" class="strokes">
+                    <g class="stroke-shape">
+                      <path d="M2839.60009765625,800.8333129882812L2839.60009765625,804.1666870117188M2842.10009765625,799.1666870117188L2842.10009765625,805.8333129882812M2852.10009765625,799.1666870117188L2852.10009765625,805.8333129882812M2854.60009765625,800.8333129882812L2854.60009765625,804.1666870117188M2842.10009765625,802.5L2852.10009765625,802.5" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1;stroke-linecap:round">
+                      </path>
+                    </g>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e06165bca755" style="fill:#000000" width="20" height="20" rx="0" ry="0">
+                <g id="shape-23ec9847-60af-805d-8008-e06165bddf51" style="display:none">
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165bddf51">
+                    <rect rx="0" ry="0" x="2907.7" y="792.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="20" height="20" fill="none" style="fill:none">
+                    </rect>
+                  </g>
+                </g>
+                <g id="shape-23ec9847-60af-805d-8008-e06165bddf52" style="fill:#000000" rx="0" ry="0">
+                  <g id="shape-23ec9847-60af-805d-8008-e06165be078a">
+                    <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165be078a">
+                      <path d="M2911.033203125,798.3333129882812L2914.36669921875,798.3333129882812M2917.699951171875,798.3333129882812L2924.36669921875,798.3333129882812M2911.033203125,806.6666870117188L2917.699951171875,806.6666870117188M2921.033203125,806.6666870117188L2924.36669921875,806.6666870117188" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+                      </path>
+                    </g>
+                    <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083cd59adef-23ec9847-60af-805d-8008-e06165be078a" class="strokes">
+                      <g class="stroke-shape">
+                        <path d="M2911.033203125,798.3333129882812L2914.36669921875,798.3333129882812M2917.699951171875,798.3333129882812L2924.36669921875,798.3333129882812M2911.033203125,806.6666870117188L2917.699951171875,806.6666870117188M2921.033203125,806.6666870117188L2924.36669921875,806.6666870117188" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1;stroke-linecap:round">
+                        </path>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="shape-23ec9847-60af-805d-8008-e06165be078b">
+                    <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165be078b">
+                      <ellipse cx="2916.033333333333" cy="798.3333333333333" rx="1.6666666666667425" ry="1.6666666666666856" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+                      </ellipse>
+                    </g>
+                    <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083cd5c68a9-23ec9847-60af-805d-8008-e06165be078b" class="strokes">
+                      <g class="stroke-shape">
+                        <ellipse cx="2916.033333333333" cy="798.3333333333333" rx="1.6666666666667425" ry="1.6666666666666856" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1">
+                        </ellipse>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="shape-23ec9847-60af-805d-8008-e06165be078c">
+                    <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165be078c">
+                      <ellipse cx="2919.3666666666663" cy="806.6666666666666" rx="1.666666666666515" ry="1.6666666666666288" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+                      </ellipse>
+                    </g>
+                    <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083cd5f3503-23ec9847-60af-805d-8008-e06165be078c" class="strokes">
+                      <g class="stroke-shape">
+                        <ellipse cx="2919.3666666666663" cy="806.6666666666666" rx="1.666666666666515" ry="1.6666666666666288" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1">
+                        </ellipse>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e065c17d1b6e">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2660" y="322" width="78" height="12" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="25" height="14" id="fill-0-render-208044-0">
+                      <g>
+                        <rect width="25" height="14" style="fill:#77827c">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c17d1b6e">
+                    <text x="2686.5" y="335" dominant-baseline="ideographic" textLength="25" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#77827c">REPS</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e065c18c269e">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2770" y="322" width="155" height="12" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="38.44999694824219" height="14" id="fill-0-render-208045-0">
+                      <g>
+                        <rect width="38.44999694824219" height="14" style="fill:#77827c">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c18c269e">
+                    <text x="2828.2666625976562" y="335" dominant-baseline="ideographic" textLength="38.44999694824219" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#77827c">WEIGHT</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e065c1a69251">
+                <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c1a69251">
+                  <rect rx="6" ry="6" x="2660" y="336" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="24" style="fill:#f7f9f6">
+                  </rect>
+                </g>
+                <g id="strokes-23ec9847-60af-805d-8008-e083cd663bf4-23ec9847-60af-805d-8008-e065c1a69251" class="strokes">
+                  <g class="stroke-shape">
+                    <rect rx="6" ry="6" x="2660" y="336" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="24" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+                    </rect>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e065c1b21fdb">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2660" y="341" width="78" height="14" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="7.6833343505859375" height="18" id="fill-0-render-208047-0">
+                      <g>
+                        <rect width="7.6833343505859375" height="18" style="fill:#17211e">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c1b21fdb">
+                    <text x="2695.1499938964844" y="357.8000030517578" dominant-baseline="ideographic" textLength="7.6833343505859375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:13px;text-decoration:none;direction:ltr;fill:#17211e">8</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e065c1bfc206">
+                <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c1bfc206">
+                  <rect rx="6" ry="6" x="2770" y="336" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="24" style="fill:#f7f9f6">
+                  </rect>
+                </g>
+                <g id="strokes-23ec9847-60af-805d-8008-e083cd6aa016-23ec9847-60af-805d-8008-e065c1bfc206" class="strokes">
+                  <g class="stroke-shape">
+                    <rect rx="6" ry="6" x="2770" y="336" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="24" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+                    </rect>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e065c1cac707">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2770" y="341" width="155" height="14" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="33.23333740234375" height="18" id="fill-0-render-208049-0">
+                      <g>
+                        <rect width="33.23333740234375" height="18" style="fill:#17211e">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c1cac707">
+                    <text x="2830.883331298828" y="357.8000030517578" dominant-baseline="ideographic" textLength="33.23333740234375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:13px;text-decoration:none;direction:ltr;fill:#17211e">60 kg</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e065c1d8e38f">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="391" width="30" height="14" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="7.633331298828125" height="18" id="fill-0-render-208050-0">
+                      <g>
+                        <rect width="7.633331298828125" height="18" style="fill:#17211e">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c1d8e38f">
+                    <text x="2625.183334350586" y="407.8000030517578" dominant-baseline="ideographic" textLength="7.633331298828125" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:13px;text-decoration:none;direction:ltr;fill:#17211e">2</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e065c1e79dd1">
+                <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c1e79dd1">
+                  <rect rx="6" ry="6" x="2660" y="386" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="24" style="fill:#f7f9f6">
+                  </rect>
+                </g>
+                <g id="strokes-23ec9847-60af-805d-8008-e083cd720687-23ec9847-60af-805d-8008-e065c1e79dd1" class="strokes">
+                  <g class="stroke-shape">
+                    <rect rx="6" ry="6" x="2660" y="386" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="24" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+                    </rect>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e065c1f2c39d">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2660" y="391" width="78" height="14" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="7.6833343505859375" height="18" id="fill-0-render-208052-0">
+                      <g>
+                        <rect width="7.6833343505859375" height="18" style="fill:#17211e">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c1f2c39d">
+                    <text x="2695.1499938964844" y="407.8000030517578" dominant-baseline="ideographic" textLength="7.6833343505859375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:13px;text-decoration:none;direction:ltr;fill:#17211e">8</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e065c201533d">
+                <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c201533d">
+                  <rect rx="6" ry="6" x="2770" y="386" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="24" style="fill:#f7f9f6">
+                  </rect>
+                </g>
+                <g id="strokes-23ec9847-60af-805d-8008-e083cd76bc80-23ec9847-60af-805d-8008-e065c201533d" class="strokes">
+                  <g class="stroke-shape">
+                    <rect rx="6" ry="6" x="2770" y="386" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="24" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+                    </rect>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e065c20cb39b">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2770" y="391" width="155" height="14" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="33.23333740234375" height="18" id="fill-0-render-208054-0">
+                      <g>
+                        <rect width="33.23333740234375" height="18" style="fill:#17211e">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c20cb39b">
+                    <text x="2830.883331298828" y="407.8000030517578" dominant-baseline="ideographic" textLength="33.23333740234375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:13px;text-decoration:none;direction:ltr;fill:#17211e">60 kg</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e070019a57aa">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="516" width="30" height="12" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="18.26666259765625" height="14" id="fill-0-render-208055-0">
+                      <g>
+                        <rect width="18.26666259765625" height="14" style="fill:#77827c">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e070019a57aa">
+                    <text x="2619.866668701172" y="529" dominant-baseline="ideographic" textLength="18.26666259765625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#77827c">SET</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e07001af76a3">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2660" y="516" width="78" height="12" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="25" height="14" id="fill-0-render-208056-0">
+                      <g>
+                        <rect width="25" height="14" style="fill:#77827c">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e07001af76a3">
+                    <text x="2686.5" y="529" dominant-baseline="ideographic" textLength="25" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#77827c">REPS</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e07001c3b22c">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2770" y="516" width="155" height="12" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="38.44999694824219" height="14" id="fill-0-render-208057-0">
+                      <g>
+                        <rect width="38.44999694824219" height="14" style="fill:#77827c">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e07001c3b22c">
+                    <text x="2828.2666625976562" y="529" dominant-baseline="ideographic" textLength="38.44999694824219" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#77827c">WEIGHT</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e07001d7f636">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="533" width="30" height="14" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="5.066680908203125" height="17" id="fill-0-render-208058-0">
+                      <g>
+                        <rect width="5.066680908203125" height="17" style="fill:#17211e">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e07001d7f636">
+                    <text x="2626.4666595458984" y="548.6999969482422" dominant-baseline="ideographic" textLength="5.066680908203125" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#17211e">1</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e07001eb9a0f">
+                <g class="fills" id="fills-23ec9847-60af-805d-8008-e07001eb9a0f">
+                  <rect rx="4" ry="4" x="2660" y="530" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="20" style="fill:#f7f9f6">
+                  </rect>
+                </g>
+                <g id="strokes-23ec9847-60af-805d-8008-e083cd84c376-23ec9847-60af-805d-8008-e07001eb9a0f" class="strokes">
+                  <g class="stroke-shape">
+                    <rect rx="4" ry="4" x="2660" y="530" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="20" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+                    </rect>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e07001f8c26c">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2660" y="533" width="78" height="14" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="12" height="17" id="fill-0-render-208060-0">
+                      <g>
+                        <rect width="12" height="17" style="fill:#17211e">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e07001f8c26c">
+                    <text x="2693" y="548.6999969482422" dominant-baseline="ideographic" textLength="12" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:400;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#17211e">10</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e070020a6f67">
+                <g class="fills" id="fills-23ec9847-60af-805d-8008-e070020a6f67">
+                  <rect rx="4" ry="4" x="2770" y="530" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="20" style="fill:#f7f9f6">
+                  </rect>
+                </g>
+                <g id="strokes-23ec9847-60af-805d-8008-e083cd894c8a-23ec9847-60af-805d-8008-e070020a6f67" class="strokes">
+                  <g class="stroke-shape">
+                    <rect rx="4" ry="4" x="2770" y="530" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="20" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+                    </rect>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e07002179ab0">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2770" y="533" width="155" height="14" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="27.100006103515625" height="17" id="fill-0-render-208062-0">
+                      <g>
+                        <rect width="27.100006103515625" height="17" style="fill:#17211e">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e07002179ab0">
+                    <text x="2833.949996948242" y="548.6999969482422" dominant-baseline="ideographic" textLength="27.100006103515625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:400;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#17211e">18 kg</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e0700229ab83">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="575" width="30" height="14" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="7.0500030517578125" height="17" id="fill-0-render-208063-0">
+                      <g>
+                        <rect width="7.0500030517578125" height="17" style="fill:#17211e">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e0700229ab83">
+                    <text x="2625.4666595458984" y="590.6999969482422" dominant-baseline="ideographic" textLength="7.0500030517578125" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#17211e">2</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e070023e2079">
+                <g class="fills" id="fills-23ec9847-60af-805d-8008-e070023e2079">
+                  <rect rx="4" ry="4" x="2660" y="572" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="20" style="fill:#f7f9f6">
+                  </rect>
+                </g>
+                <g id="strokes-23ec9847-60af-805d-8008-e083cd9021fa-23ec9847-60af-805d-8008-e070023e2079" class="strokes">
+                  <g class="stroke-shape">
+                    <rect rx="4" ry="4" x="2660" y="572" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="20" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+                    </rect>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e070024b7267">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2660" y="575" width="78" height="14" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="12" height="17" id="fill-0-render-208065-0">
+                      <g>
+                        <rect width="12" height="17" style="fill:#17211e">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e070024b7267">
+                    <text x="2693" y="590.6999969482422" dominant-baseline="ideographic" textLength="12" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:400;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#17211e">10</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e070025d7c66">
+                <g class="fills" id="fills-23ec9847-60af-805d-8008-e070025d7c66">
+                  <rect rx="4" ry="4" x="2770" y="572" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="20" style="fill:#f7f9f6">
+                  </rect>
+                </g>
+                <g id="strokes-23ec9847-60af-805d-8008-e083cd94b048-23ec9847-60af-805d-8008-e070025d7c66" class="strokes">
+                  <g class="stroke-shape">
+                    <rect rx="4" ry="4" x="2770" y="572" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="20" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+                    </rect>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e070026b9a59">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2770" y="575" width="155" height="14" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="27.100006103515625" height="17" id="fill-0-render-208067-0">
+                      <g>
+                        <rect width="27.100006103515625" height="17" style="fill:#17211e">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e070026b9a59">
+                    <text x="2833.949996948242" y="590.6999969482422" dominant-baseline="ideographic" textLength="27.100006103515625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:400;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#17211e">18 kg</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e070027e45e6">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="617" width="30" height="14" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="6.866668701171875" height="17" id="fill-0-render-208068-0">
+                      <g>
+                        <rect width="6.866668701171875" height="17" style="fill:#17211e">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e070027e45e6">
+                    <text x="2625.566665649414" y="632.6999969482422" dominant-baseline="ideographic" textLength="6.866668701171875" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#17211e">3</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e0700292f594">
+                <g class="fills" id="fills-23ec9847-60af-805d-8008-e0700292f594">
+                  <rect rx="4" ry="4" x="2660" y="614" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="20" style="fill:#f7f9f6">
+                  </rect>
+                </g>
+                <g id="strokes-23ec9847-60af-805d-8008-e083cd9bdacb-23ec9847-60af-805d-8008-e0700292f594" class="strokes">
+                  <g class="stroke-shape">
+                    <rect rx="4" ry="4" x="2660" y="614" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="20" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+                    </rect>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e07002a08a8d">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2660" y="617" width="78" height="14" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="12" height="17" id="fill-0-render-208070-0">
+                      <g>
+                        <rect width="12" height="17" style="fill:#17211e">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e07002a08a8d">
+                    <text x="2693" y="632.6999969482422" dominant-baseline="ideographic" textLength="12" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:400;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#17211e">10</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e07002b373ad">
+                <g class="fills" id="fills-23ec9847-60af-805d-8008-e07002b373ad">
+                  <rect rx="4" ry="4" x="2770" y="614" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="20" style="fill:#f7f9f6">
+                  </rect>
+                </g>
+                <g id="strokes-23ec9847-60af-805d-8008-e083cda0b6c0-23ec9847-60af-805d-8008-e07002b373ad" class="strokes">
+                  <g class="stroke-shape">
+                    <rect rx="4" ry="4" x="2770" y="614" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="20" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+                    </rect>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e07002c10787">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2770" y="617" width="155" height="14" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="27.100006103515625" height="17" id="fill-0-render-208072-0">
+                      <g>
+                        <rect width="27.100006103515625" height="17" style="fill:#17211e">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e07002c10787">
+                    <text x="2833.949996948242" y="632.6999969482422" dominant-baseline="ideographic" textLength="27.100006103515625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:400;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#17211e">18 kg</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e07002fb20ce">
+                <g class="fills" id="fills-23ec9847-60af-805d-8008-e07002fb20ce">
+                  <rect rx="4" ry="4" x="2614" y="553" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="325" height="16" style="fill:#ffffff">
+                  </rect>
+                </g>
+                <g id="strokes-23ec9847-60af-805d-8008-e083cda52af7-23ec9847-60af-805d-8008-e07002fb20ce" class="strokes">
+                  <g class="stroke-shape">
+                    <rect rx="4" ry="4" x="2614" y="553" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="325" height="16" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+                    </rect>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e0700348ed10">
+                <g class="fills" id="fills-23ec9847-60af-805d-8008-e0700348ed10">
+                  <rect rx="4" ry="4" x="2614" y="595" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="325" height="16" style="fill:#ffffff">
+                  </rect>
+                </g>
+                <g id="strokes-23ec9847-60af-805d-8008-e083cda759f2-23ec9847-60af-805d-8008-e0700348ed10" class="strokes">
+                  <g class="stroke-shape">
+                    <rect rx="4" ry="4" x="2614" y="595" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="325" height="16" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+                    </rect>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e07003940a86">
+                <g class="fills" id="fills-23ec9847-60af-805d-8008-e07003940a86">
+                  <rect rx="5" ry="5" x="2614" y="363" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="325" height="20" style="fill:#ffffff">
+                  </rect>
+                </g>
+                <g id="strokes-23ec9847-60af-805d-8008-e083cda95796-23ec9847-60af-805d-8008-e07003940a86" class="strokes">
+                  <g class="stroke-shape">
+                    <rect rx="5" ry="5" x="2614" y="363" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="325" height="20" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+                    </rect>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e07003b9bd00">
+                <g class="fills" id="fills-23ec9847-60af-805d-8008-e07003b9bd00">
+                  <rect rx="6" ry="6" x="2614" y="411" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="325" height="15" style="fill:#e9efe8">
+                  </rect>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e07003c71834">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="413" width="325" height="12" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="48.48333740234375" height="15" id="fill-0-render-208077-0">
+                      <g>
+                        <rect width="48.48333740234375" height="15" style="fill:#183c35">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e07003c71834">
+                    <text x="2752.25" y="427.1000061035156" dominant-baseline="ideographic" textLength="48.48333740234375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:11px;text-decoration:none;direction:ltr;fill:#183c35">+ Add set</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e07003dd84be">
+                <g class="fills" id="fills-23ec9847-60af-805d-8008-e07003dd84be">
+                  <rect rx="6" ry="6" x="2614" y="636" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="325" height="18" style="fill:#e9efe8">
+                  </rect>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e07003eb8f3c">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="639" width="325" height="12" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="48.48333740234375" height="15" id="fill-0-render-208079-0">
+                      <g>
+                        <rect width="48.48333740234375" height="15" style="fill:#183c35">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e07003eb8f3c">
+                    <text x="2752.25" y="653.1000061035156" dominant-baseline="ideographic" textLength="48.48333740234375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:11px;text-decoration:none;direction:ltr;fill:#183c35">+ Add set</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e0711f024664">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="367" width="325" height="12" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="56.916656494140625" height="14" id="fill-0-render-208080-0">
+                      <g>
+                        <rect width="56.916656494140625" height="14" style="fill:#183c35">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e0711f024664">
+                    <text x="2748.0333404541016" y="380" dominant-baseline="ideographic" textLength="56.916656494140625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#183c35">REST · 01:30</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e07124b535ad">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="555" width="325" height="12" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="56.916656494140625" height="14" id="fill-0-render-208081-0">
+                      <g>
+                        <rect width="56.916656494140625" height="14" style="fill:#183c35">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e07124b535ad">
+                    <text x="2748.0333404541016" y="568" dominant-baseline="ideographic" textLength="56.916656494140625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#183c35">REST · 01:30</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e07124d7bd30">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="597" width="325" height="12" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="56.916656494140625" height="14" id="fill-0-render-208082-0">
+                      <g>
+                        <rect width="56.916656494140625" height="14" style="fill:#183c35">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e07124d7bd30">
+                    <text x="2748.0333404541016" y="610" dominant-baseline="ideographic" textLength="56.916656494140625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#183c35">REST · 01:30</text>
+                  </g>
+                </g>
+              </g>
+              <g id="shape-23ec9847-60af-805d-8008-e07486a2dae8">
+                <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="341" width="30" height="14" rx="0" ry="0">
+                  <defs>
+                    <pattern patternUnits="objectBoundingBox" width="5.48333740234375" height="18" id="fill-0-render-208083-0">
+                      <g>
+                        <rect width="5.48333740234375" height="18" style="fill:#17211e">
+                        </rect>
+                      </g>
+                    </pattern>
+                  </defs>
+                  <g class="fills" id="fills-23ec9847-60af-805d-8008-e07486a2dae8">
+                    <text x="2626.25" y="357.8000030517578" dominant-baseline="ideographic" textLength="5.48333740234375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:13px;text-decoration:none;direction:ltr;fill:#17211e">1</text>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b480f20f4">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2600" y="7" width="98" height="11" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="97.453125" height="13" id="fill-0-render-208084-0">
+          <g>
+            <rect width="97.453125" height="13" style="fill:#77827c;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b480f20f4">
+        <text x="2600" y="18" dominant-baseline="ideographic" textLength="97.453125" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:9px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">07 / TEMPLATE EDITOR</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b482d3446">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2602" y="26" width="21" height="12" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="20.109375" height="14" id="fill-0-render-208085-0">
+          <g>
+            <rect width="20.109375" height="14" style="fill:#17211e;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b482d3446">
+        <text x="2602" y="39" dominant-baseline="ideographic" textLength="20.109375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#17211e;fill-opacity:1">9:41</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b484bb80d">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2906" y="26" width="24" height="12" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="23.78125" height="14" id="fill-0-render-208086-0">
+          <g>
+            <rect width="23.78125" height="14" style="fill:#17211e;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b484bb80d">
+        <text x="2906" y="39" dominant-baseline="ideographic" textLength="23.78125" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#17211e;fill-opacity:1">● ● ▰</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4869e7d8">
+    <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4869e7d8">
+      <ellipse cx="2612" cy="68" rx="12" ry="12" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:#d7ff59;fill-opacity:1">
+      </ellipse>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b487db67a">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2607.71875" y="59.5" width="9" height="18" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="8.550003051757812" height="20" id="fill-0-render-208088-0">
+          <g>
+            <rect width="8.550003051757812" height="20" style="fill:#17211e;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b487db67a">
+        <text x="2607.71875" y="78.5" dominant-baseline="ideographic" textLength="8.550003051757812" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:800;white-space:pre;font-size:15px;text-decoration:none;direction:ltr;fill:#17211e;fill-opacity:1">+</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b489c01ab">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2636" y="57" width="136" height="27" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="135.0625" height="30" id="fill-0-render-208089-0">
+          <g>
+            <rect width="135.0625" height="30" style="fill:#17211e;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b489c01ab">
+        <text x="2636" y="85" dominant-baseline="ideographic" textLength="135.0625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:800;white-space:pre;font-size:22px;text-decoration:none;direction:ltr;fill:#17211e;fill-opacity:1">New session</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b48ba6802">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2637" y="84" width="110" height="10" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="109.625" height="11" id="fill-0-render-208090-0">
+          <g>
+            <rect width="109.625" height="11" style="fill:#77827c;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b48ba6802">
+        <text x="2637" y="94" dominant-baseline="ideographic" textLength="109.625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">CREATE A REPEATABLE PLAN</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b48d99230">
+    <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b48d99230">
+      <ellipse cx="2938" cy="71" rx="16" ry="16" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:#183c35;fill-opacity:1">
+      </ellipse>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b48ee4537">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2933.9765625" y="64.5" width="9" height="15" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="8.050003051757812" height="17" id="fill-0-render-208092-0">
+          <g>
+            <rect width="8.050003051757812" height="17" style="fill:#d7ff59;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b48ee4537">
+        <text x="2933.9765625" y="80.19999694824219" dominant-baseline="ideographic" textLength="8.050003051757812" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#d7ff59;fill-opacity:1">A</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b490ed4f5">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2600" y="114" width="21" height="10" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="20.90625" height="11" id="fill-0-render-208093-0">
+          <g>
+            <rect width="20.90625" height="11" style="fill:#77827c;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b490ed4f5">
+        <text x="2600" y="124" dominant-baseline="ideographic" textLength="20.90625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">TITLE</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b492ff7d4">
+    <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b492ff7d4">
+      <rect rx="11" ry="11" x="2600" y="131" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="353" height="40" style="fill:#ffffff;fill-opacity:1">
+      </rect>
+    </g>
+    <g id="strokes-23ec9847-60af-805d-8008-e083cdc9adde-d6a9616b-c881-80e2-8008-e05b492ff7d4" class="strokes">
+      <g class="stroke-shape">
+        <rect rx="11" ry="11" x="2600" y="131" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="353" height="40" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0;stroke-opacity:1">
+        </rect>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b49489eba">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2613" y="144" width="82" height="12" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="81.875" height="14" id="fill-0-render-208095-0">
+          <g>
+            <rect width="81.875" height="14" style="fill:#77827c;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b49489eba">
+        <text x="2613" y="157" dominant-baseline="ideographic" textLength="81.875" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">e.g. Upper Body A</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b49681de7">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2600" y="180" width="53" height="10" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="52.875" height="11" id="fill-0-render-208096-0">
+          <g>
+            <rect width="52.875" height="11" style="fill:#77827c;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b49681de7">
+        <text x="2600" y="190" dominant-baseline="ideographic" textLength="52.875" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">DESCRIPTION</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4988a404">
+    <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4988a404">
+      <rect rx="11" ry="11" x="2600" y="197" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="353" height="40" style="fill:#ffffff;fill-opacity:1">
+      </rect>
+    </g>
+    <g id="strokes-23ec9847-60af-805d-8008-e083cdcd861a-d6a9616b-c881-80e2-8008-e05b4988a404" class="strokes">
+      <g class="stroke-shape">
+        <rect rx="11" ry="11" x="2600" y="197" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="353" height="40" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0;stroke-opacity:1">
+        </rect>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b49a2272c">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2613" y="210" width="78" height="12" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="77.109375" height="14" id="fill-0-render-208098-0">
+          <g>
+            <rect width="77.109375" height="14" style="fill:#77827c;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b49a2272c">
+        <text x="2613" y="223" dominant-baseline="ideographic" textLength="77.109375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">Add a short note</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b49c46390">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2600" y="244" width="43" height="10" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="42.984375" height="11" id="fill-0-render-208099-0">
+          <g>
+            <rect width="42.984375" height="11" style="fill:#77827c;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b49c46390">
+        <text x="2600" y="254" dominant-baseline="ideographic" textLength="42.984375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">EXERCISES</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b49e4e1cf">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2894" y="244" width="34" height="10" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="33.234375" height="11" id="fill-0-render-208100-0">
+          <g>
+            <rect width="33.234375" height="11" style="fill:#183c35;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b49e4e1cf">
+        <text x="2894" y="254" dominant-baseline="ideographic" textLength="33.234375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#183c35;fill-opacity:1">2 ADDED</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4a053759">
+    <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4a053759">
+      <rect rx="14" ry="14" x="2600" y="263" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="353" height="165" style="fill:#ffffff;fill-opacity:1">
+      </rect>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4a1c58c4">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="276" width="200" height="14" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="123.08332824707031" height="15" id="fill-0-render-208102-0">
+          <g>
+            <rect width="123.08332824707031" height="15" style="fill:#17211e;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4a1c58c4">
+        <text x="2614" y="290.1000061035156" dominant-baseline="ideographic" textLength="123.08332824707031" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:11px;text-decoration:none;direction:ltr;fill:#17211e;fill-opacity:1">01 Barbell bench press</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4a3d2388">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="296" width="24" height="9" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="23.125" height="9" id="fill-0-render-208103-0">
+          <g>
+            <rect width="23.125" height="9" style="fill:#77827c;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4a3d2388">
+        <text x="2614" y="304" dominant-baseline="ideographic" textLength="23.125" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:7px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">CHEST</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4a5d23a3">
+    <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4a5d23a3">
+      <rect rx="0" ry="0" x="2614" y="316" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="325" height="1" style="fill:#e2e7e0;fill-opacity:1">
+      </rect>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4ad28b6a">
+    <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4ad28b6a">
+      <rect rx="10" ry="10" x="2600" y="437" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="353" height="41" style="fill:#f1e8db;fill-opacity:1">
+      </rect>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4ae9ef6e">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2613" y="432" width="166" height="10" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="165.8125" height="11" id="fill-0-render-208106-0">
+          <g>
+            <rect width="165.8125" height="11" style="fill:#17211e;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4ae9ef6e">
+        <text x="2613" y="442" dominant-baseline="ideographic" textLength="165.8125" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#17211e;fill-opacity:1">✎ Notes · controlled tempo on the way down</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4b0aea88">
+    <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4b0aea88">
+      <rect rx="12" ry="12" x="2600" y="488" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="353" height="168" style="fill:#ffffff;fill-opacity:1">
+      </rect>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4b264fa5">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="500" width="280" height="12" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="127.13333129882812" height="14" id="fill-0-render-208108-0">
+          <g>
+            <rect width="127.13333129882812" height="14" style="fill:#17211e;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4b264fa5">
+        <text x="2614" y="513" dominant-baseline="ideographic" textLength="127.13333129882812" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#17211e;fill-opacity:1">02 Incline dumbbell press</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4b6cb447">
+    <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4b6cb447">
+      <rect rx="10" ry="10" x="2600" y="666" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="164" height="36" style="fill:#e9efe8;fill-opacity:1">
+      </rect>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4b85d182">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2613" y="677" width="130" height="10" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="46.28334045410156" height="11" id="fill-0-render-208110-0">
+          <g>
+            <rect width="46.28334045410156" height="11" style="fill:#183c35;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4b85d182">
+        <text x="2613" y="687.3000030517578" dominant-baseline="ideographic" textLength="46.28334045410156" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#183c35;fill-opacity:1">+ Add break</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4ba8583c">
+    <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4ba8583c">
+      <rect rx="10" ry="10" x="2773" y="532" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="180" height="36" style="fill:#ffffff;fill-opacity:1">
+      </rect>
+    </g>
+    <g id="strokes-23ec9847-60af-805d-8008-e083cdde63ca-d6a9616b-c881-80e2-8008-e05b4ba8583c" class="strokes">
+      <g class="stroke-shape">
+        <rect rx="10" ry="10" x="2773" y="532" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="180" height="36" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0;stroke-opacity:1">
+        </rect>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4bc3401c">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2787" y="543" width="129.9999999999991" height="10" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="57.33332824707031" height="11" id="fill-0-render-208112-0">
+          <g>
+            <rect width="57.33332824707031" height="11" style="fill:#17211e;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4bc3401c">
+        <text x="2787" y="553.3000030517578" dominant-baseline="ideographic" textLength="57.33332824707031" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#17211e;fill-opacity:1">+ Add exercise</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4be4275f">
+    <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4be4275f">
+      <rect rx="13" ry="13" x="2600" y="724" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="215" height="43" style="fill:#183c35;fill-opacity:1">
+      </rect>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4bfba679">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="737" width="187" height="14" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="69.26666259765625" height="15" id="fill-0-render-208114-0">
+          <g>
+            <rect width="69.26666259765625" height="15" style="fill:#ffffff;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4bfba679">
+        <text x="2672.866668701172" y="751.1000061035156" dominant-baseline="ideographic" textLength="69.26666259765625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:11px;text-decoration:none;direction:ltr;fill:#ffffff;fill-opacity:1">Save session</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4c1d264e">
+    <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4c1d264e">
+      <rect rx="12" ry="12" x="2825" y="724" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="128" height="43" style="fill:#ffffff;fill-opacity:1">
+      </rect>
+    </g>
+    <g id="strokes-23ec9847-60af-805d-8008-e083cde37716-d6a9616b-c881-80e2-8008-e05b4c1d264e" class="strokes">
+      <g class="stroke-shape">
+        <rect rx="12" ry="12" x="2825" y="724" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="128" height="43" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0;stroke-opacity:1">
+        </rect>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4c36fa6e">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2844" y="740" width="90" height="11" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="33.01666259765625" height="13" id="fill-0-render-208116-0">
+          <g>
+            <rect width="33.01666259765625" height="13" style="fill:#77827c;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4c36fa6e">
+        <text x="2872.4833374023438" y="751.8999938964844" dominant-baseline="ideographic" textLength="33.01666259765625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:9px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">Discard</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4c57f6b9">
+    <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4c57f6b9">
+      <rect rx="0" ry="0" x="2598" y="780" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="357" height="1" style="fill:#e2e7e0;fill-opacity:1">
+      </rect>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4c6db763">
+    <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4c6db763">
+      <ellipse cx="2635.3" cy="802.5" rx="9.5" ry="9.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:#e9efe8;fill-opacity:1">
+      </ellipse>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4ca36007">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2603.3" y="818" width="64" height="10" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="29.23333740234375" height="11" id="fill-0-render-208119-0">
+          <g>
+            <rect width="29.23333740234375" height="11" style="fill:#77827c;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4ca36007">
+        <text x="2620.6833312988283" y="828.3000030517578" dominant-baseline="ideographic" textLength="29.23333740234375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">Current</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4cc4b682">
+    <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4cc4b682">
+      <ellipse cx="2705.9" cy="802.5" rx="9.5" ry="9.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:#d7ff59;fill-opacity:1">
+      </ellipse>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4cfcfd3e">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2688.2671875" y="818" width="36" height="10" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="35.265625" height="11" id="fill-0-render-208121-0">
+          <g>
+            <rect width="35.265625" height="11" style="fill:#17211e;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4cfcfd3e">
+        <text x="2688.2671875" y="828" dominant-baseline="ideographic" textLength="35.265625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:700;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#17211e;fill-opacity:1">Sessions</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4d1fd03b">
+    <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4d1fd03b">
+      <ellipse cx="2776.5" cy="802.5" rx="9.5" ry="9.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:#e9efe8;fill-opacity:1">
+      </ellipse>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4d590f0a">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2763.0234375" y="818" width="27" height="10" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="26.953125" height="11" id="fill-0-render-208123-0">
+          <g>
+            <rect width="26.953125" height="11" style="fill:#77827c;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4d590f0a">
+        <text x="2763.0234375" y="828" dominant-baseline="ideographic" textLength="26.953125" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">History</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4d7cbd74">
+    <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4d7cbd74">
+      <ellipse cx="2847.1" cy="802.5" rx="9.5" ry="9.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:#e9efe8;fill-opacity:1">
+      </ellipse>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4db68516">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2829.13125" y="818" width="36" height="10" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="35.9375" height="11" id="fill-0-render-208125-0">
+          <g>
+            <rect width="35.9375" height="11" style="fill:#77827c;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4db68516">
+        <text x="2829.13125" y="828" dominant-baseline="ideographic" textLength="35.9375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">Exercises</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4dda1554">
+    <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4dda1554">
+      <ellipse cx="2917.7" cy="802.5" rx="9.5" ry="9.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:#e9efe8;fill-opacity:1">
+      </ellipse>
+    </g>
+  </g>
+  <g id="shape-d6a9616b-c881-80e2-8008-e05b4e13d105">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2901.825" y="818" width="32" height="10" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="31.75" height="11" id="fill-0-render-208127-0">
+          <g>
+            <rect width="31.75" height="11" style="fill:#77827c;fill-opacity:1">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-d6a9616b-c881-80e2-8008-e05b4e13d105">
+        <text x="2901.825" y="828" dominant-baseline="ideographic" textLength="31.75" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:Manrope;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:8px;text-decoration:none;direction:ltr;fill:#77827c;fill-opacity:1">Settings</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e061659be1d3" style="fill:#000000" width="20" height="20" rx="0" ry="0">
+    <g id="shape-23ec9847-60af-805d-8008-e061659c4f9a" style="display:none">
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e061659c4f9a">
+        <rect rx="0" ry="0" x="2625.3" y="792.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="20" height="20" fill="none" style="fill:none">
+        </rect>
+      </g>
+    </g>
+    <g id="shape-23ec9847-60af-805d-8008-e061659c99e2">
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e061659c99e2">
+        <path d="M2627.800048828125,801.25L2635.300048828125,795L2642.800048828125,801.25M2629.88330078125,800.4166870117188L2629.88330078125,810L2640.716796875,810L2640.716796875,800.4166870117188M2633.216796875,810L2633.216796875,804.1666870117188L2637.38330078125,804.1666870117188L2637.38330078125,810" fill="none" stroke-linecap="round" stroke-linejoin="round" style="fill:none">
+        </path>
+      </g>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round" id="strokes-23ec9847-60af-805d-8008-e083cdf4289f-23ec9847-60af-805d-8008-e061659c99e2" class="strokes">
+        <g class="stroke-shape">
+          <path d="M2627.800048828125,801.25L2635.300048828125,795L2642.800048828125,801.25M2629.88330078125,800.4166870117188L2629.88330078125,810L2640.716796875,810L2640.716796875,800.4166870117188M2633.216796875,810L2633.216796875,804.1666870117188L2637.38330078125,804.1666870117188L2637.38330078125,810" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1;stroke-linecap:round">
+          </path>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e06165a2e7a6" style="fill:#000000" width="20" height="20" rx="0" ry="0">
+    <g id="shape-23ec9847-60af-805d-8008-e06165a334a2" style="display:none">
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165a334a2">
+        <rect rx="0" ry="0" x="2695.9" y="792.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="20" height="20" fill="none" style="fill:none">
+        </rect>
+      </g>
+    </g>
+    <g id="shape-23ec9847-60af-805d-8008-e06165a3758c" style="fill:#000000" rx="0" ry="0">
+      <g id="shape-23ec9847-60af-805d-8008-e06165a3758d">
+        <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165a3758d">
+          <rect rx="2" ry="2" x="2699.2333333333336" y="796.25" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="13.33333333333303" height="12.5" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+          </rect>
+        </g>
+        <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083cdf9bf22-23ec9847-60af-805d-8008-e06165a3758d" class="strokes">
+          <g class="stroke-shape">
+            <rect rx="2" ry="2" x="2699.2333333333336" y="796.25" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="13.33333333333303" height="12.5" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1">
+            </rect>
+          </g>
+        </g>
+      </g>
+      <g id="shape-23ec9847-60af-805d-8008-e06165a3758e">
+        <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165a3758e">
+          <path d="M2702.566650390625,800L2709.233154296875,800M2702.566650390625,802.5L2709.233154296875,802.5M2702.566650390625,805L2709.233154296875,805" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+          </path>
+        </g>
+        <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083cdfb85fd-23ec9847-60af-805d-8008-e06165a3758e" class="strokes">
+          <g class="stroke-shape">
+            <path d="M2702.566650390625,800L2709.233154296875,800M2702.566650390625,802.5L2709.233154296875,802.5M2702.566650390625,805L2709.233154296875,805" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1;stroke-linecap:round">
+            </path>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e06165aaa40b" style="fill:#000000" width="20" height="20" rx="0" ry="0">
+    <g id="shape-23ec9847-60af-805d-8008-e06165ab3166" style="display:none">
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165ab3166">
+        <rect rx="0" ry="0" x="2766.5" y="792.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="20" height="20" fill="none" style="fill:none">
+        </rect>
+      </g>
+    </g>
+    <g id="shape-23ec9847-60af-805d-8008-e06165ab3167" style="fill:#000000" rx="0" ry="0">
+      <g id="shape-23ec9847-60af-805d-8008-e06165ab3168">
+        <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165ab3168">
+          <ellipse cx="2776.5" cy="802.5" rx="7.0833333333332575" ry="7.083333333333314" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+          </ellipse>
+        </g>
+        <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083ce013d79-23ec9847-60af-805d-8008-e06165ab3168" class="strokes">
+          <g class="stroke-shape">
+            <ellipse cx="2776.5" cy="802.5" rx="7.0833333333332575" ry="7.083333333333314" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1">
+            </ellipse>
+          </g>
+        </g>
+      </g>
+      <g id="shape-23ec9847-60af-805d-8008-e06165ab584c">
+        <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165ab584c">
+          <path d="M2776.5,798.3333129882812L2776.5,802.5L2779.416748046875,804.1666870117188" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+          </path>
+        </g>
+        <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083ce036228-23ec9847-60af-805d-8008-e06165ab584c" class="strokes">
+          <g class="stroke-shape">
+            <path d="M2776.5,798.3333129882812L2776.5,802.5L2779.416748046875,804.1666870117188" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1;stroke-linecap:round">
+            </path>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e06165b411b3" style="fill:#000000" width="20" height="20" rx="0" ry="0">
+    <g id="shape-23ec9847-60af-805d-8008-e06165b49ddf" style="display:none">
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165b49ddf">
+        <rect rx="0" ry="0" x="2837.1" y="792.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="20" height="20" fill="none" style="fill:none">
+        </rect>
+      </g>
+    </g>
+    <g id="shape-23ec9847-60af-805d-8008-e06165b49de0">
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165b49de0">
+        <path d="M2839.60009765625,800.8333129882812L2839.60009765625,804.1666870117188M2842.10009765625,799.1666870117188L2842.10009765625,805.8333129882812M2852.10009765625,799.1666870117188L2852.10009765625,805.8333129882812M2854.60009765625,800.8333129882812L2854.60009765625,804.1666870117188M2842.10009765625,802.5L2852.10009765625,802.5" fill="none" stroke-linecap="round" stroke-linejoin="round" style="fill:none">
+        </path>
+      </g>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round" id="strokes-23ec9847-60af-805d-8008-e083ce080bf9-23ec9847-60af-805d-8008-e06165b49de0" class="strokes">
+        <g class="stroke-shape">
+          <path d="M2839.60009765625,800.8333129882812L2839.60009765625,804.1666870117188M2842.10009765625,799.1666870117188L2842.10009765625,805.8333129882812M2852.10009765625,799.1666870117188L2852.10009765625,805.8333129882812M2854.60009765625,800.8333129882812L2854.60009765625,804.1666870117188M2842.10009765625,802.5L2852.10009765625,802.5" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1;stroke-linecap:round">
+          </path>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e06165bca755" style="fill:#000000" width="20" height="20" rx="0" ry="0">
+    <g id="shape-23ec9847-60af-805d-8008-e06165bddf51" style="display:none">
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165bddf51">
+        <rect rx="0" ry="0" x="2907.7" y="792.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="20" height="20" fill="none" style="fill:none">
+        </rect>
+      </g>
+    </g>
+    <g id="shape-23ec9847-60af-805d-8008-e06165bddf52" style="fill:#000000" rx="0" ry="0">
+      <g id="shape-23ec9847-60af-805d-8008-e06165be078a">
+        <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165be078a">
+          <path d="M2911.033203125,798.3333129882812L2914.36669921875,798.3333129882812M2917.699951171875,798.3333129882812L2924.36669921875,798.3333129882812M2911.033203125,806.6666870117188L2917.699951171875,806.6666870117188M2921.033203125,806.6666870117188L2924.36669921875,806.6666870117188" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+          </path>
+        </g>
+        <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083ce0d98c7-23ec9847-60af-805d-8008-e06165be078a" class="strokes">
+          <g class="stroke-shape">
+            <path d="M2911.033203125,798.3333129882812L2914.36669921875,798.3333129882812M2917.699951171875,798.3333129882812L2924.36669921875,798.3333129882812M2911.033203125,806.6666870117188L2917.699951171875,806.6666870117188M2921.033203125,806.6666870117188L2924.36669921875,806.6666870117188" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1;stroke-linecap:round">
+            </path>
+          </g>
+        </g>
+      </g>
+      <g id="shape-23ec9847-60af-805d-8008-e06165be078b">
+        <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165be078b">
+          <ellipse cx="2916.033333333333" cy="798.3333333333333" rx="1.6666666666667425" ry="1.6666666666666856" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+          </ellipse>
+        </g>
+        <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083ce0fe781-23ec9847-60af-805d-8008-e06165be078b" class="strokes">
+          <g class="stroke-shape">
+            <ellipse cx="2916.033333333333" cy="798.3333333333333" rx="1.6666666666667425" ry="1.6666666666666856" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1">
+            </ellipse>
+          </g>
+        </g>
+      </g>
+      <g id="shape-23ec9847-60af-805d-8008-e06165be078c">
+        <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165be078c">
+          <ellipse cx="2919.3666666666663" cy="806.6666666666666" rx="1.666666666666515" ry="1.6666666666666288" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+          </ellipse>
+        </g>
+        <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083ce121973-23ec9847-60af-805d-8008-e06165be078c" class="strokes">
+          <g class="stroke-shape">
+            <ellipse cx="2919.3666666666663" cy="806.6666666666666" rx="1.666666666666515" ry="1.6666666666666288" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1">
+            </ellipse>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e065c17d1b6e">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2660" y="322" width="78" height="12" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="25" height="14" id="fill-0-render-208150-0">
+          <g>
+            <rect width="25" height="14" style="fill:#77827c">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c17d1b6e">
+        <text x="2686.5" y="335" dominant-baseline="ideographic" textLength="25" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#77827c">REPS</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e065c18c269e">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2770" y="322" width="155" height="12" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="38.44999694824219" height="14" id="fill-0-render-208151-0">
+          <g>
+            <rect width="38.44999694824219" height="14" style="fill:#77827c">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c18c269e">
+        <text x="2828.2666625976562" y="335" dominant-baseline="ideographic" textLength="38.44999694824219" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#77827c">WEIGHT</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e065c1a69251">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c1a69251">
+      <rect rx="6" ry="6" x="2660" y="336" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="24" style="fill:#f7f9f6">
+      </rect>
+    </g>
+    <g id="strokes-23ec9847-60af-805d-8008-e083ce1660d9-23ec9847-60af-805d-8008-e065c1a69251" class="strokes">
+      <g class="stroke-shape">
+        <rect rx="6" ry="6" x="2660" y="336" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="24" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+        </rect>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e065c1b21fdb">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2660" y="341" width="78" height="14" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="7.6833343505859375" height="18" id="fill-0-render-208153-0">
+          <g>
+            <rect width="7.6833343505859375" height="18" style="fill:#17211e">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c1b21fdb">
+        <text x="2695.1499938964844" y="357.8000030517578" dominant-baseline="ideographic" textLength="7.6833343505859375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:13px;text-decoration:none;direction:ltr;fill:#17211e">8</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e065c1bfc206">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c1bfc206">
+      <rect rx="6" ry="6" x="2770" y="336" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="24" style="fill:#f7f9f6">
+      </rect>
+    </g>
+    <g id="strokes-23ec9847-60af-805d-8008-e083ce18e184-23ec9847-60af-805d-8008-e065c1bfc206" class="strokes">
+      <g class="stroke-shape">
+        <rect rx="6" ry="6" x="2770" y="336" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="24" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+        </rect>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e065c1cac707">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2770" y="341" width="155" height="14" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="33.23333740234375" height="18" id="fill-0-render-208155-0">
+          <g>
+            <rect width="33.23333740234375" height="18" style="fill:#17211e">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c1cac707">
+        <text x="2830.883331298828" y="357.8000030517578" dominant-baseline="ideographic" textLength="33.23333740234375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:13px;text-decoration:none;direction:ltr;fill:#17211e">60 kg</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e065c1d8e38f">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="391" width="30" height="14" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="7.633331298828125" height="18" id="fill-0-render-208156-0">
+          <g>
+            <rect width="7.633331298828125" height="18" style="fill:#17211e">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c1d8e38f">
+        <text x="2625.183334350586" y="407.8000030517578" dominant-baseline="ideographic" textLength="7.633331298828125" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:13px;text-decoration:none;direction:ltr;fill:#17211e">2</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e065c1e79dd1">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c1e79dd1">
+      <rect rx="6" ry="6" x="2660" y="386" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="24" style="fill:#f7f9f6">
+      </rect>
+    </g>
+    <g id="strokes-23ec9847-60af-805d-8008-e083ce1cf44d-23ec9847-60af-805d-8008-e065c1e79dd1" class="strokes">
+      <g class="stroke-shape">
+        <rect rx="6" ry="6" x="2660" y="386" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="24" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+        </rect>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e065c1f2c39d">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2660" y="391" width="78" height="14" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="7.6833343505859375" height="18" id="fill-0-render-208158-0">
+          <g>
+            <rect width="7.6833343505859375" height="18" style="fill:#17211e">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c1f2c39d">
+        <text x="2695.1499938964844" y="407.8000030517578" dominant-baseline="ideographic" textLength="7.6833343505859375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:13px;text-decoration:none;direction:ltr;fill:#17211e">8</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e065c201533d">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c201533d">
+      <rect rx="6" ry="6" x="2770" y="386" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="24" style="fill:#f7f9f6">
+      </rect>
+    </g>
+    <g id="strokes-23ec9847-60af-805d-8008-e083ce1f581d-23ec9847-60af-805d-8008-e065c201533d" class="strokes">
+      <g class="stroke-shape">
+        <rect rx="6" ry="6" x="2770" y="386" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="24" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+        </rect>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e065c20cb39b">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2770" y="391" width="155" height="14" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="33.23333740234375" height="18" id="fill-0-render-208160-0">
+          <g>
+            <rect width="33.23333740234375" height="18" style="fill:#17211e">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e065c20cb39b">
+        <text x="2830.883331298828" y="407.8000030517578" dominant-baseline="ideographic" textLength="33.23333740234375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:500;white-space:pre;font-size:13px;text-decoration:none;direction:ltr;fill:#17211e">60 kg</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e070019a57aa">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="516" width="30" height="12" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="18.26666259765625" height="14" id="fill-0-render-208161-0">
+          <g>
+            <rect width="18.26666259765625" height="14" style="fill:#77827c">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e070019a57aa">
+        <text x="2619.866668701172" y="529" dominant-baseline="ideographic" textLength="18.26666259765625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#77827c">SET</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e07001af76a3">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2660" y="516" width="78" height="12" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="25" height="14" id="fill-0-render-208162-0">
+          <g>
+            <rect width="25" height="14" style="fill:#77827c">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e07001af76a3">
+        <text x="2686.5" y="529" dominant-baseline="ideographic" textLength="25" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#77827c">REPS</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e07001c3b22c">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2770" y="516" width="155" height="12" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="38.44999694824219" height="14" id="fill-0-render-208163-0">
+          <g>
+            <rect width="38.44999694824219" height="14" style="fill:#77827c">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e07001c3b22c">
+        <text x="2828.2666625976562" y="529" dominant-baseline="ideographic" textLength="38.44999694824219" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#77827c">WEIGHT</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e07001d7f636">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="533" width="30" height="14" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="5.066680908203125" height="17" id="fill-0-render-208164-0">
+          <g>
+            <rect width="5.066680908203125" height="17" style="fill:#17211e">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e07001d7f636">
+        <text x="2626.4666595458984" y="548.6999969482422" dominant-baseline="ideographic" textLength="5.066680908203125" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#17211e">1</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e07001eb9a0f">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e07001eb9a0f">
+      <rect rx="4" ry="4" x="2660" y="530" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="20" style="fill:#f7f9f6">
+      </rect>
+    </g>
+    <g id="strokes-23ec9847-60af-805d-8008-e083ce27b6f3-23ec9847-60af-805d-8008-e07001eb9a0f" class="strokes">
+      <g class="stroke-shape">
+        <rect rx="4" ry="4" x="2660" y="530" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="20" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+        </rect>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e07001f8c26c">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2660" y="533" width="78" height="14" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="12" height="17" id="fill-0-render-208166-0">
+          <g>
+            <rect width="12" height="17" style="fill:#17211e">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e07001f8c26c">
+        <text x="2693" y="548.6999969482422" dominant-baseline="ideographic" textLength="12" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:400;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#17211e">10</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e070020a6f67">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e070020a6f67">
+      <rect rx="4" ry="4" x="2770" y="530" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="20" style="fill:#f7f9f6">
+      </rect>
+    </g>
+    <g id="strokes-23ec9847-60af-805d-8008-e083ce2a6841-23ec9847-60af-805d-8008-e070020a6f67" class="strokes">
+      <g class="stroke-shape">
+        <rect rx="4" ry="4" x="2770" y="530" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="20" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+        </rect>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e07002179ab0">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2770" y="533" width="155" height="14" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="27.100006103515625" height="17" id="fill-0-render-208168-0">
+          <g>
+            <rect width="27.100006103515625" height="17" style="fill:#17211e">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e07002179ab0">
+        <text x="2833.949996948242" y="548.6999969482422" dominant-baseline="ideographic" textLength="27.100006103515625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:400;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#17211e">18 kg</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e0700229ab83">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="575" width="30" height="14" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="7.0500030517578125" height="17" id="fill-0-render-208169-0">
+          <g>
+            <rect width="7.0500030517578125" height="17" style="fill:#17211e">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e0700229ab83">
+        <text x="2625.4666595458984" y="590.6999969482422" dominant-baseline="ideographic" textLength="7.0500030517578125" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#17211e">2</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e070023e2079">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e070023e2079">
+      <rect rx="4" ry="4" x="2660" y="572" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="20" style="fill:#f7f9f6">
+      </rect>
+    </g>
+    <g id="strokes-23ec9847-60af-805d-8008-e083ce2e6751-23ec9847-60af-805d-8008-e070023e2079" class="strokes">
+      <g class="stroke-shape">
+        <rect rx="4" ry="4" x="2660" y="572" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="20" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+        </rect>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e070024b7267">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2660" y="575" width="78" height="14" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="12" height="17" id="fill-0-render-208171-0">
+          <g>
+            <rect width="12" height="17" style="fill:#17211e">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e070024b7267">
+        <text x="2693" y="590.6999969482422" dominant-baseline="ideographic" textLength="12" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:400;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#17211e">10</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e070025d7c66">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e070025d7c66">
+      <rect rx="4" ry="4" x="2770" y="572" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="20" style="fill:#f7f9f6">
+      </rect>
+    </g>
+    <g id="strokes-23ec9847-60af-805d-8008-e083ce30fa20-23ec9847-60af-805d-8008-e070025d7c66" class="strokes">
+      <g class="stroke-shape">
+        <rect rx="4" ry="4" x="2770" y="572" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="20" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+        </rect>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e070026b9a59">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2770" y="575" width="155" height="14" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="27.100006103515625" height="17" id="fill-0-render-208173-0">
+          <g>
+            <rect width="27.100006103515625" height="17" style="fill:#17211e">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e070026b9a59">
+        <text x="2833.949996948242" y="590.6999969482422" dominant-baseline="ideographic" textLength="27.100006103515625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:400;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#17211e">18 kg</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e070027e45e6">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="617" width="30" height="14" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="6.866668701171875" height="17" id="fill-0-render-208174-0">
+          <g>
+            <rect width="6.866668701171875" height="17" style="fill:#17211e">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e070027e45e6">
+        <text x="2625.566665649414" y="632.6999969482422" dominant-baseline="ideographic" textLength="6.866668701171875" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#17211e">3</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e0700292f594">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e0700292f594">
+      <rect rx="4" ry="4" x="2660" y="614" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="20" style="fill:#f7f9f6">
+      </rect>
+    </g>
+    <g id="strokes-23ec9847-60af-805d-8008-e083ce34c60b-23ec9847-60af-805d-8008-e0700292f594" class="strokes">
+      <g class="stroke-shape">
+        <rect rx="4" ry="4" x="2660" y="614" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="78" height="20" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+        </rect>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e07002a08a8d">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2660" y="617" width="78" height="14" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="12" height="17" id="fill-0-render-208176-0">
+          <g>
+            <rect width="12" height="17" style="fill:#17211e">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e07002a08a8d">
+        <text x="2693" y="632.6999969482422" dominant-baseline="ideographic" textLength="12" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:400;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#17211e">10</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e07002b373ad">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e07002b373ad">
+      <rect rx="4" ry="4" x="2770" y="614" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="20" style="fill:#f7f9f6">
+      </rect>
+    </g>
+    <g id="strokes-23ec9847-60af-805d-8008-e083ce375226-23ec9847-60af-805d-8008-e07002b373ad" class="strokes">
+      <g class="stroke-shape">
+        <rect rx="4" ry="4" x="2770" y="614" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="155" height="20" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+        </rect>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e07002c10787">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2770" y="617" width="155" height="14" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="27.100006103515625" height="17" id="fill-0-render-208178-0">
+          <g>
+            <rect width="27.100006103515625" height="17" style="fill:#17211e">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e07002c10787">
+        <text x="2833.949996948242" y="632.6999969482422" dominant-baseline="ideographic" textLength="27.100006103515625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:400;white-space:pre;font-size:12px;text-decoration:none;direction:ltr;fill:#17211e">18 kg</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e07002fb20ce">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e07002fb20ce">
+      <rect rx="4" ry="4" x="2614" y="553" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="325" height="16" style="fill:#ffffff">
+      </rect>
+    </g>
+    <g id="strokes-23ec9847-60af-805d-8008-e083ce3a367f-23ec9847-60af-805d-8008-e07002fb20ce" class="strokes">
+      <g class="stroke-shape">
+        <rect rx="4" ry="4" x="2614" y="553" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="325" height="16" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+        </rect>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e0700348ed10">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e0700348ed10">
+      <rect rx="4" ry="4" x="2614" y="595" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="325" height="16" style="fill:#ffffff">
+      </rect>
+    </g>
+    <g id="strokes-23ec9847-60af-805d-8008-e083ce3b1647-23ec9847-60af-805d-8008-e0700348ed10" class="strokes">
+      <g class="stroke-shape">
+        <rect rx="4" ry="4" x="2614" y="595" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="325" height="16" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+        </rect>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e07003940a86">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e07003940a86">
+      <rect rx="5" ry="5" x="2614" y="363" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="325" height="20" style="fill:#ffffff">
+      </rect>
+    </g>
+    <g id="strokes-23ec9847-60af-805d-8008-e083ce3c5aec-23ec9847-60af-805d-8008-e07003940a86" class="strokes">
+      <g class="stroke-shape">
+        <rect rx="5" ry="5" x="2614" y="363" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="325" height="20" style="fill:none;fill-opacity:none;stroke-width:1;stroke:#e2e7e0">
+        </rect>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e07003b9bd00">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e07003b9bd00">
+      <rect rx="6" ry="6" x="2614" y="411" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="325" height="15" style="fill:#e9efe8">
+      </rect>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e07003c71834">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="413" width="325" height="12" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="48.48333740234375" height="15" id="fill-0-render-208183-0">
+          <g>
+            <rect width="48.48333740234375" height="15" style="fill:#183c35">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e07003c71834">
+        <text x="2752.25" y="427.1000061035156" dominant-baseline="ideographic" textLength="48.48333740234375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:11px;text-decoration:none;direction:ltr;fill:#183c35">+ Add set</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e07003dd84be">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e07003dd84be">
+      <rect rx="6" ry="6" x="2614" y="636" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="325" height="18" style="fill:#e9efe8">
+      </rect>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e07003eb8f3c">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="639" width="325" height="12" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="48.48333740234375" height="15" id="fill-0-render-208185-0">
+          <g>
+            <rect width="48.48333740234375" height="15" style="fill:#183c35">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e07003eb8f3c">
+        <text x="2752.25" y="653.1000061035156" dominant-baseline="ideographic" textLength="48.48333740234375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:11px;text-decoration:none;direction:ltr;fill:#183c35">+ Add set</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e0711f024664">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="367" width="325" height="12" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="56.916656494140625" height="14" id="fill-0-render-208186-0">
+          <g>
+            <rect width="56.916656494140625" height="14" style="fill:#183c35">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e0711f024664">
+        <text x="2748.0333404541016" y="380" dominant-baseline="ideographic" textLength="56.916656494140625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#183c35">REST · 01:30</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e07124b535ad">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="555" width="325" height="12" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="56.916656494140625" height="14" id="fill-0-render-208187-0">
+          <g>
+            <rect width="56.916656494140625" height="14" style="fill:#183c35">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e07124b535ad">
+        <text x="2748.0333404541016" y="568" dominant-baseline="ideographic" textLength="56.916656494140625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#183c35">REST · 01:30</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e07124d7bd30">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="597" width="325" height="12" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="56.916656494140625" height="14" id="fill-0-render-208188-0">
+          <g>
+            <rect width="56.916656494140625" height="14" style="fill:#183c35">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e07124d7bd30">
+        <text x="2748.0333404541016" y="610" dominant-baseline="ideographic" textLength="56.916656494140625" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:10px;text-decoration:none;direction:ltr;fill:#183c35">REST · 01:30</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e07486a2dae8">
+    <g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="2614" y="341" width="30" height="14" rx="0" ry="0">
+      <defs>
+        <pattern patternUnits="objectBoundingBox" width="5.48333740234375" height="18" id="fill-0-render-208189-0">
+          <g>
+            <rect width="5.48333740234375" height="18" style="fill:#17211e">
+            </rect>
+          </g>
+        </pattern>
+      </defs>
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e07486a2dae8">
+        <text x="2626.25" y="357.8000030517578" dominant-baseline="ideographic" textLength="5.48333740234375" lengthAdjust="spacingAndGlyphs" style="text-transform:none;font-family:&quot;Manrope&quot;;letter-spacing:normal;font-style:normal;font-weight:600;white-space:pre;font-size:13px;text-decoration:none;direction:ltr;fill:#17211e">1</text>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e061659c4f9a" style="display:none">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e061659c4f9a">
+      <rect rx="0" ry="0" x="2625.3" y="792.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="20" height="20" fill="none" style="fill:none">
+      </rect>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e061659c99e2">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e061659c99e2">
+      <path d="M2627.800048828125,801.25L2635.300048828125,795L2642.800048828125,801.25M2629.88330078125,800.4166870117188L2629.88330078125,810L2640.716796875,810L2640.716796875,800.4166870117188M2633.216796875,810L2633.216796875,804.1666870117188L2637.38330078125,804.1666870117188L2637.38330078125,810" fill="none" stroke-linecap="round" stroke-linejoin="round" style="fill:none">
+      </path>
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" id="strokes-23ec9847-60af-805d-8008-e083ce486f95-23ec9847-60af-805d-8008-e061659c99e2" class="strokes">
+      <g class="stroke-shape">
+        <path d="M2627.800048828125,801.25L2635.300048828125,795L2642.800048828125,801.25M2629.88330078125,800.4166870117188L2629.88330078125,810L2640.716796875,810L2640.716796875,800.4166870117188M2633.216796875,810L2633.216796875,804.1666870117188L2637.38330078125,804.1666870117188L2637.38330078125,810" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1;stroke-linecap:round">
+        </path>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e06165a334a2" style="display:none">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165a334a2">
+      <rect rx="0" ry="0" x="2695.9" y="792.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="20" height="20" fill="none" style="fill:none">
+      </rect>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e06165a3758c" style="fill:#000000" rx="0" ry="0">
+    <g id="shape-23ec9847-60af-805d-8008-e06165a3758d">
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165a3758d">
+        <rect rx="2" ry="2" x="2699.2333333333336" y="796.25" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="13.33333333333303" height="12.5" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+        </rect>
+      </g>
+      <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083ce4b93e6-23ec9847-60af-805d-8008-e06165a3758d" class="strokes">
+        <g class="stroke-shape">
+          <rect rx="2" ry="2" x="2699.2333333333336" y="796.25" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="13.33333333333303" height="12.5" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1">
+          </rect>
+        </g>
+      </g>
+    </g>
+    <g id="shape-23ec9847-60af-805d-8008-e06165a3758e">
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165a3758e">
+        <path d="M2702.566650390625,800L2709.233154296875,800M2702.566650390625,802.5L2709.233154296875,802.5M2702.566650390625,805L2709.233154296875,805" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+        </path>
+      </g>
+      <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083ce4d404a-23ec9847-60af-805d-8008-e06165a3758e" class="strokes">
+        <g class="stroke-shape">
+          <path d="M2702.566650390625,800L2709.233154296875,800M2702.566650390625,802.5L2709.233154296875,802.5M2702.566650390625,805L2709.233154296875,805" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1;stroke-linecap:round">
+          </path>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e06165a3758d">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165a3758d">
+      <rect rx="2" ry="2" x="2699.2333333333336" y="796.25" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="13.33333333333303" height="12.5" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+      </rect>
+    </g>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083ce4f66ba-23ec9847-60af-805d-8008-e06165a3758d" class="strokes">
+      <g class="stroke-shape">
+        <rect rx="2" ry="2" x="2699.2333333333336" y="796.25" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="13.33333333333303" height="12.5" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1">
+        </rect>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e06165a3758e">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165a3758e">
+      <path d="M2702.566650390625,800L2709.233154296875,800M2702.566650390625,802.5L2709.233154296875,802.5M2702.566650390625,805L2709.233154296875,805" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+      </path>
+    </g>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083ce50d366-23ec9847-60af-805d-8008-e06165a3758e" class="strokes">
+      <g class="stroke-shape">
+        <path d="M2702.566650390625,800L2709.233154296875,800M2702.566650390625,802.5L2709.233154296875,802.5M2702.566650390625,805L2709.233154296875,805" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1;stroke-linecap:round">
+        </path>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e06165ab3166" style="display:none">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165ab3166">
+      <rect rx="0" ry="0" x="2766.5" y="792.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="20" height="20" fill="none" style="fill:none">
+      </rect>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e06165ab3167" style="fill:#000000" rx="0" ry="0">
+    <g id="shape-23ec9847-60af-805d-8008-e06165ab3168">
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165ab3168">
+        <ellipse cx="2776.5" cy="802.5" rx="7.0833333333332575" ry="7.083333333333314" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+        </ellipse>
+      </g>
+      <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083ce53fbd5-23ec9847-60af-805d-8008-e06165ab3168" class="strokes">
+        <g class="stroke-shape">
+          <ellipse cx="2776.5" cy="802.5" rx="7.0833333333332575" ry="7.083333333333314" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1">
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g id="shape-23ec9847-60af-805d-8008-e06165ab584c">
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165ab584c">
+        <path d="M2776.5,798.3333129882812L2776.5,802.5L2779.416748046875,804.1666870117188" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+        </path>
+      </g>
+      <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083ce559454-23ec9847-60af-805d-8008-e06165ab584c" class="strokes">
+        <g class="stroke-shape">
+          <path d="M2776.5,798.3333129882812L2776.5,802.5L2779.416748046875,804.1666870117188" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1;stroke-linecap:round">
+          </path>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e06165ab3168">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165ab3168">
+      <ellipse cx="2776.5" cy="802.5" rx="7.0833333333332575" ry="7.083333333333314" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+      </ellipse>
+    </g>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083ce5732de-23ec9847-60af-805d-8008-e06165ab3168" class="strokes">
+      <g class="stroke-shape">
+        <ellipse cx="2776.5" cy="802.5" rx="7.0833333333332575" ry="7.083333333333314" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1">
+        </ellipse>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e06165ab584c">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165ab584c">
+      <path d="M2776.5,798.3333129882812L2776.5,802.5L2779.416748046875,804.1666870117188" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+      </path>
+    </g>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083ce5860c9-23ec9847-60af-805d-8008-e06165ab584c" class="strokes">
+      <g class="stroke-shape">
+        <path d="M2776.5,798.3333129882812L2776.5,802.5L2779.416748046875,804.1666870117188" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1;stroke-linecap:round">
+        </path>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e06165b49ddf" style="display:none">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165b49ddf">
+      <rect rx="0" ry="0" x="2837.1" y="792.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="20" height="20" fill="none" style="fill:none">
+      </rect>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e06165b49de0">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165b49de0">
+      <path d="M2839.60009765625,800.8333129882812L2839.60009765625,804.1666870117188M2842.10009765625,799.1666870117188L2842.10009765625,805.8333129882812M2852.10009765625,799.1666870117188L2852.10009765625,805.8333129882812M2854.60009765625,800.8333129882812L2854.60009765625,804.1666870117188M2842.10009765625,802.5L2852.10009765625,802.5" fill="none" stroke-linecap="round" stroke-linejoin="round" style="fill:none">
+      </path>
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" id="strokes-23ec9847-60af-805d-8008-e083ce5a4eb7-23ec9847-60af-805d-8008-e06165b49de0" class="strokes">
+      <g class="stroke-shape">
+        <path d="M2839.60009765625,800.8333129882812L2839.60009765625,804.1666870117188M2842.10009765625,799.1666870117188L2842.10009765625,805.8333129882812M2852.10009765625,799.1666870117188L2852.10009765625,805.8333129882812M2854.60009765625,800.8333129882812L2854.60009765625,804.1666870117188M2842.10009765625,802.5L2852.10009765625,802.5" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1;stroke-linecap:round">
+        </path>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e06165bddf51" style="display:none">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165bddf51">
+      <rect rx="0" ry="0" x="2907.7" y="792.5" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="20" height="20" fill="none" style="fill:none">
+      </rect>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e06165bddf52" style="fill:#000000" rx="0" ry="0">
+    <g id="shape-23ec9847-60af-805d-8008-e06165be078a">
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165be078a">
+        <path d="M2911.033203125,798.3333129882812L2914.36669921875,798.3333129882812M2917.699951171875,798.3333129882812L2924.36669921875,798.3333129882812M2911.033203125,806.6666870117188L2917.699951171875,806.6666870117188M2921.033203125,806.6666870117188L2924.36669921875,806.6666870117188" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+        </path>
+      </g>
+      <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083ce5daa55-23ec9847-60af-805d-8008-e06165be078a" class="strokes">
+        <g class="stroke-shape">
+          <path d="M2911.033203125,798.3333129882812L2914.36669921875,798.3333129882812M2917.699951171875,798.3333129882812L2924.36669921875,798.3333129882812M2911.033203125,806.6666870117188L2917.699951171875,806.6666870117188M2921.033203125,806.6666870117188L2924.36669921875,806.6666870117188" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1;stroke-linecap:round">
+          </path>
+        </g>
+      </g>
+    </g>
+    <g id="shape-23ec9847-60af-805d-8008-e06165be078b">
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165be078b">
+        <ellipse cx="2916.033333333333" cy="798.3333333333333" rx="1.6666666666667425" ry="1.6666666666666856" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+        </ellipse>
+      </g>
+      <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083ce5fbd98-23ec9847-60af-805d-8008-e06165be078b" class="strokes">
+        <g class="stroke-shape">
+          <ellipse cx="2916.033333333333" cy="798.3333333333333" rx="1.6666666666667425" ry="1.6666666666666856" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1">
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g id="shape-23ec9847-60af-805d-8008-e06165be078c">
+      <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165be078c">
+        <ellipse cx="2919.3666666666663" cy="806.6666666666666" rx="1.666666666666515" ry="1.6666666666666288" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+        </ellipse>
+      </g>
+      <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083ce611897-23ec9847-60af-805d-8008-e06165be078c" class="strokes">
+        <g class="stroke-shape">
+          <ellipse cx="2919.3666666666663" cy="806.6666666666666" rx="1.666666666666515" ry="1.6666666666666288" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1">
+          </ellipse>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e06165be078a">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165be078a">
+      <path d="M2911.033203125,798.3333129882812L2914.36669921875,798.3333129882812M2917.699951171875,798.3333129882812L2924.36669921875,798.3333129882812M2911.033203125,806.6666870117188L2917.699951171875,806.6666870117188M2921.033203125,806.6666870117188L2924.36669921875,806.6666870117188" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+      </path>
+    </g>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083ce629165-23ec9847-60af-805d-8008-e06165be078a" class="strokes">
+      <g class="stroke-shape">
+        <path d="M2911.033203125,798.3333129882812L2914.36669921875,798.3333129882812M2917.699951171875,798.3333129882812L2924.36669921875,798.3333129882812M2911.033203125,806.6666870117188L2917.699951171875,806.6666870117188M2921.033203125,806.6666870117188L2924.36669921875,806.6666870117188" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1;stroke-linecap:round">
+        </path>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e06165be078b">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165be078b">
+      <ellipse cx="2916.033333333333" cy="798.3333333333333" rx="1.6666666666667425" ry="1.6666666666666856" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+      </ellipse>
+    </g>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083ce63eddb-23ec9847-60af-805d-8008-e06165be078b" class="strokes">
+      <g class="stroke-shape">
+        <ellipse cx="2916.033333333333" cy="798.3333333333333" rx="1.6666666666667425" ry="1.6666666666666856" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1">
+        </ellipse>
+      </g>
+    </g>
+  </g>
+  <g id="shape-23ec9847-60af-805d-8008-e06165be078c">
+    <g class="fills" id="fills-23ec9847-60af-805d-8008-e06165be078c">
+      <ellipse cx="2919.3666666666663" cy="806.6666666666666" rx="1.666666666666515" ry="1.6666666666666288" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" fill="none" stroke-linejoin="round" stroke-linecap="round" style="fill:none">
+      </ellipse>
+    </g>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round" id="strokes-23ec9847-60af-805d-8008-e083ce65183b-23ec9847-60af-805d-8008-e06165be078c" class="strokes">
+      <g class="stroke-shape">
+        <ellipse cx="2919.3666666666663" cy="806.6666666666666" rx="1.666666666666515" ry="1.6666666666666288" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill:none;fill-opacity:none;stroke-width:1.8;stroke:#17211e;stroke-opacity:1">
+        </ellipse>
+      </g>
+    </g>
+  </g>
+</svg>
