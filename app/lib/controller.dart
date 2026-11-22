@@ -55,7 +55,10 @@ class GymController extends ChangeNotifier {
     final s = entry.sets[index];
     s.done = !s.done;
     await save();
-    if (s.done && index < entry.sets.length - 1 && s.rest > 0) {
+    if (!entry.type.cardio &&
+        s.done &&
+        index < entry.sets.length - 1 &&
+        s.rest > 0) {
       await startRest(s.rest);
     }
   }
@@ -123,7 +126,9 @@ class GymController extends ChangeNotifier {
   Map<String, ({String name, double kg, DateTime date})> get records {
     final result = <String, ({String name, double kg, DateTime date})>{};
     for (final w in data.history.reversed) {
-      for (final e in w.plan.entries) {
+      for (final e in w.plan.entries.where(
+        (e) => e.type == ExerciseType.strength,
+      )) {
         for (final s in e.sets.where((s) => s.done)) {
           if (!result.containsKey(e.exerciseId) ||
               s.kg > result[e.exerciseId]!.kg) {

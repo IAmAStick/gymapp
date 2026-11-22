@@ -20,22 +20,35 @@ String dayLabel(DateTime d) =>
 bool sameDay(DateTime a, DateTime b) =>
     a.year == b.year && a.month == b.month && a.day == b.day;
 
+enum ExerciseType { strength, timedHold, treadmill, bike }
+
+extension ExerciseTypeInfo on ExerciseType {
+  bool get cardio =>
+      this == ExerciseType.treadmill || this == ExerciseType.bike;
+  String get label =>
+      ['Strength', 'Timed hold', 'Treadmill', 'Stationary bike'][index];
+}
+
 class Exercise {
   String id, name, description;
+  ExerciseType type;
   List<String> muscles;
   Exercise({
     required this.id,
     required this.name,
     this.description = '',
+    this.type = ExerciseType.strength,
     required this.muscles,
   });
   Map<String, dynamic> toJson() => {
     'id': id,
     'name': name,
     'description': description,
+    'type': type.name,
     'muscles': muscles,
   };
   factory Exercise.fromJson(Map<String, dynamic> j) => Exercise(
+    type: ExerciseType.values.byName(j['type'] ?? 'strength'),
     id: j['id'],
     name: j['name'],
     description: j['description'],
@@ -45,16 +58,32 @@ class Exercise {
 
 class WorkoutSet {
   int reps, rest;
+  int seconds;
+  double incline, resistance;
   double kg;
   bool done;
-  WorkoutSet({this.reps = 8, this.kg = 0, this.rest = 90, this.done = false});
+  WorkoutSet({
+    this.seconds = 30,
+    this.incline = 0,
+    this.resistance = 0,
+    this.reps = 8,
+    this.kg = 0,
+    this.rest = 90,
+    this.done = false,
+  });
   Map<String, dynamic> toJson() => {
+    'seconds': seconds,
+    'incline': incline,
+    'resistance': resistance,
     'reps': reps,
     'kg': kg,
     'rest': rest,
     'done': done,
   };
   factory WorkoutSet.fromJson(Map<String, dynamic> j) => WorkoutSet(
+    seconds: j['seconds'] ?? 30,
+    incline: (j['incline'] as num?)?.toDouble() ?? 0,
+    resistance: (j['resistance'] as num?)?.toDouble() ?? 0,
     reps: j['reps'],
     kg: (j['kg'] as num).toDouble(),
     rest: j['rest'],
@@ -64,11 +93,13 @@ class WorkoutSet {
 
 class WorkoutEntry {
   String exerciseId, name, notes;
+  ExerciseType type;
   List<String> muscles;
   List<WorkoutSet> sets;
   // A timed break is an ordered entry with a duration and no sets.
   int? breakSeconds;
   WorkoutEntry({
+    this.type = ExerciseType.strength,
     required this.exerciseId,
     required this.name,
     this.notes = '',
@@ -77,6 +108,7 @@ class WorkoutEntry {
     this.breakSeconds,
   });
   Map<String, dynamic> toJson() => {
+    'type': type.name,
     'exerciseId': exerciseId,
     'name': name,
     'notes': notes,
@@ -85,6 +117,7 @@ class WorkoutEntry {
     'breakSeconds': breakSeconds,
   };
   factory WorkoutEntry.fromJson(Map<String, dynamic> j) => WorkoutEntry(
+    type: ExerciseType.values.byName(j['type'] ?? 'strength'),
     exerciseId: j['exerciseId'],
     name: j['name'],
     notes: j['notes'],
@@ -165,7 +198,11 @@ class Workout {
   );
   List<WorkoutSet> get completedSets =>
       plan.entries.expand((e) => e.sets).where((s) => s.done).toList();
-  double get volume => completedSets.fold(0, (v, s) => v + s.reps * s.kg);
+  double get volume => plan.entries
+      .where((e) => e.type == ExerciseType.strength)
+      .expand((e) => e.sets)
+      .where((s) => s.done)
+      .fold(0, (v, s) => v + s.reps * s.kg);
   int get completedExercises =>
       plan.entries.where((e) => e.sets.any((s) => s.done)).length;
   int get seconds => (finished ?? DateTime.now()).difference(started).inSeconds;

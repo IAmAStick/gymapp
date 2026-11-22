@@ -45,3 +45,10 @@ Application ID: `com.ivana.gymapp`; launcher name: **GymApp**. Install updates w
 ## Design
 
 Reference `../app_layout.md`, `../Dimension-Audit.md`, and `../exports/`. Layouts adapt the 393 × 852 design to Android safe areas and scrolling rather than reproducing mock status bars. Manrope is bundled in `assets/fonts/` under the included OFL license. Notifications use flutter_local_notifications 21.x, which supports Android compile SDK 36.
+
+
+### Exercise logging update
+
+Set values can be edited directly in their rows. New exercise creation offers Strength (reps/weight), Timed hold (duration/weight), Treadmill (duration/incline %) and Stationary bike (duration/resistance level). Enter durations as minutes:seconds. Use separate cardio rows for changes in settings; cardio rows do not trigger automatic rest. Added weight remains compatible with kg/lb. Existing workouts retain their recorded exercise type and values; lifted volume and weight records apply to Strength only.
+
+Rest displays a live countdown in an ongoing Android notification, with the existing end-of-rest alert. A numeric status-bar chip is not currently implemented. On the Pixel 9 Pro, the notification-panel countdown and completion delivery with the screen off were verified.

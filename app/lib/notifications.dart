@@ -49,6 +49,26 @@ class AndroidRestAlerts implements RestAlerts {
       );
       return null;
     }
+    await plugin.show(
+      id: 2,
+      title: 'Rest timer',
+      body: 'Time until your next set',
+      notificationDetails: NotificationDetails(
+        android: AndroidNotificationDetails(
+          'rest_running',
+          'Running rest timer',
+          ongoing: true,
+          playSound: false,
+          enableVibration: false,
+          importance: Importance.low,
+          when: deadline.millisecondsSinceEpoch,
+          usesChronometer: true,
+          chronometerCountDown: true,
+          visibility: NotificationVisibility.public,
+          timeoutAfter: deadline.difference(DateTime.now()).inMilliseconds,
+        ),
+      ),
+    );
     await plugin.zonedSchedule(
       id: 1,
       title: 'Rest complete',
@@ -74,5 +94,8 @@ class AndroidRestAlerts implements RestAlerts {
   }
 
   @override
-  Future<void> cancel() => plugin.cancel(id: 1);
+  Future<void> cancel() async {
+    await plugin.cancel(id: 1);
+    await plugin.cancel(id: 2);
+  }
 }

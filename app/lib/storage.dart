@@ -33,9 +33,15 @@ class SqliteRepository implements AppRepository {
   Future<AppData> load() async {
     final rows = await db.query('app_state', where: 'id = 1');
     if (rows.isNotEmpty) {
-      return AppData.fromJson(jsonDecode(rows.first['document'] as String));
+      final data = AppData.fromJson(
+        jsonDecode(rows.first['document'] as String),
+      );
+      addTypedExercises(data);
+      await save(data);
+      return data;
     }
     final data = AppData.seed();
+    addTypedExercises(data);
     await save(data);
     return data;
   }
@@ -51,4 +57,32 @@ class SqliteRepository implements AppRepository {
 
   @override
   Future<void> close() => db.close();
+}
+
+void addTypedExercises(AppData data) {
+  // Retire only the seeded library item; preserve template and workout snapshots.
+  data.exercises.removeWhere(
+    (e) =>
+        e.id == 'exercise-16' &&
+        e.name == 'Plank' &&
+        e.type == ExerciseType.strength,
+  );
+  for (final spec in [
+    ('timed-plank', 'Plank (timed)', ExerciseType.timedHold),
+    ('wall-sit', 'Wall sit', ExerciseType.timedHold),
+    ('treadmill', 'Treadmill', ExerciseType.treadmill),
+    ('stationary-bike', 'Stationary bike', ExerciseType.bike),
+  ]) {
+    final id = 'builtin-${spec.$1}';
+    if (!data.exercises.any((e) => e.id == id)) {
+      data.exercises.add(
+        Exercise(
+          id: id,
+          name: spec.$2,
+          type: spec.$3,
+          muscles: [spec.$1 == 'timed-plank' ? 'Core' : 'Legs'],
+        ),
+      );
+    }
+  }
 }

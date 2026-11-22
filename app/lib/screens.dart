@@ -825,6 +825,7 @@ class _GymHomeState extends State<GymHome> with WidgetsBindingObserver {
 }
 
 WorkoutEntry entryFor(Exercise e, int rest) => WorkoutEntry(
+  type: e.type,
   exerciseId: e.id,
   name: e.name,
   muscles: List.from(e.muscles),
@@ -948,7 +949,8 @@ class EntryCard extends StatelessWidget {
                         ),
                       ),
                       Text(
-                        entry.muscles.join(' · ').toUpperCase(),
+                        '${entry.type.label} · ${entry.muscles.join(' · ')}'
+                            .toUpperCase(),
                         style: TextStyle(
                           fontSize: 10,
                           color: Theme.of(context).colorScheme.onSurfaceVariant,
@@ -1001,11 +1003,13 @@ class EntryCard extends StatelessWidget {
             Row(
               children: [
                 const SizedBox(width: 28),
-                const Expanded(
+                Expanded(
                   child: Center(
                     child: Text(
-                      'REPS',
-                      style: TextStyle(
+                      entry.type == ExerciseType.strength
+                          ? 'REPS'
+                          : 'TIME (m:ss)',
+                      style: const TextStyle(
                         fontSize: 10,
                         fontWeight: FontWeight.w800,
                       ),
@@ -1015,7 +1019,11 @@ class EntryCard extends StatelessWidget {
                 Expanded(
                   child: Center(
                     child: Text(
-                      'WEIGHT (${c.settings.unit})',
+                      entry.type == ExerciseType.treadmill
+                          ? 'INCLINE (%)'
+                          : entry.type == ExerciseType.bike
+                          ? 'RESISTANCE'
+                          : 'WEIGHT (${c.settings.unit})',
                       style: const TextStyle(
                         fontSize: 10,
                         fontWeight: FontWeight.w800,
@@ -1052,28 +1060,52 @@ class EntryCard extends StatelessWidget {
                     ),
                   ),
                   Expanded(
-                    child: OutlinedButton(
-                      onPressed: () => editSet(context, i),
-                      style: OutlinedButton.styleFrom(
-                        padding: const EdgeInsets.symmetric(horizontal: 4),
-                        minimumSize: const Size(0, 44),
-                      ),
-                      child: Text('${entry.sets[i].reps}'),
+                    child: InlineSetValue(
+                      key: ObjectKey(entry.sets[i]),
+                      value: entry.type == ExerciseType.strength
+                          ? '${entry.sets[i].reps}'
+                          : '${entry.sets[i].seconds ~/ 60}:${(entry.sets[i].seconds % 60).toString().padLeft(2, '0')}',
+                      duration: entry.type != ExerciseType.strength,
+                      positiveInteger: true,
+                      onValue: (v) {
+                        if (entry.type == ExerciseType.strength) {
+                          entry.sets[i].reps = v.toInt();
+                        } else {
+                          entry.sets[i].seconds = v.toInt();
+                        }
+                        onChanged();
+                      },
                     ),
                   ),
                   const SizedBox(width: 8),
                   Expanded(
-                    child: OutlinedButton(
-                      onPressed: () => editSet(context, i),
-                      style: OutlinedButton.styleFrom(
-                        padding: const EdgeInsets.symmetric(horizontal: 4),
-                        minimumSize: const Size(0, 44),
+                    child: InlineSetValue(
+                      key: ValueKey(
+                        '${identityHashCode(entry.sets[i])}-${c.settings.pounds}',
                       ),
-                      child: Text(
-                        number(
-                          displayWeight(entry.sets[i].kg, c.settings.pounds),
-                        ),
+                      value: number(
+                        entry.type == ExerciseType.treadmill
+                            ? entry.sets[i].incline
+                            : entry.type == ExerciseType.bike
+                            ? entry.sets[i].resistance
+                            : displayWeight(
+                                entry.sets[i].kg,
+                                c.settings.pounds,
+                              ),
                       ),
+                      onValue: (v) {
+                        if (entry.type == ExerciseType.treadmill) {
+                          entry.sets[i].incline = v;
+                        } else if (entry.type == ExerciseType.bike) {
+                          entry.sets[i].resistance = v;
+                        } else {
+                          entry.sets[i].kg = canonicalWeight(
+                            v,
+                            c.settings.pounds,
+                          );
+                        }
+                        onChanged();
+                      },
                     ),
                   ),
                   if (live)
@@ -1084,8 +1116,8 @@ class EntryCard extends StatelessWidget {
                         semanticLabel: 'Complete ${entry.name} set ${i + 1}',
                         onChanged: (_) => c.toggleSet(entry, i),
                       ),
-                    )
-                  else
+                    ),
+                  if (entry.sets.length > 1)
                     SizedBox(
                       width: 40,
                       child: IconButton(
@@ -1101,7 +1133,7 @@ class EntryCard extends StatelessWidget {
                     ),
                 ],
               ),
-              if (i < entry.sets.length - 1)
+              if (!entry.type.cardio && i < entry.sets.length - 1)
                 TextButton.icon(
                   style: TextButton.styleFrom(minimumSize: const Size(0, 38)),
                   onPressed: () async {
@@ -1134,90 +1166,19 @@ class EntryCard extends StatelessWidget {
               onPressed: () {
                 final last = entry.sets.last;
                 entry.sets.add(
-                  WorkoutSet(reps: last.reps, kg: last.kg, rest: last.rest),
+                  WorkoutSet(
+                    reps: last.reps,
+                    kg: last.kg,
+                    rest: last.rest,
+                    seconds: last.seconds,
+                    incline: last.incline,
+                    resistance: last.resistance,
+                  ),
                 );
                 onChanged();
               },
               icon: const Icon(Icons.add, size: 16),
               label: const Text('Add set'),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-
-  Future<void> editSet(BuildContext context, int i) async {
-    final s = entry.sets[i];
-    final reps = TextEditingController(text: '${s.reps}');
-    final weight = TextEditingController(
-      text: number(displayWeight(s.kg, c.settings.pounds)),
-    );
-    String? error;
-    await showDialog(
-      context: context,
-      builder: (ctx) => StatefulBuilder(
-        builder: (ctx, setState) => AlertDialog(
-          title: Text('Set ${i + 1}'),
-          content: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              TextField(
-                controller: reps,
-                keyboardType: TextInputType.number,
-                inputFormatters: [FilteringTextInputFormatter.digitsOnly],
-                decoration: const InputDecoration(labelText: 'Repetitions'),
-              ),
-              gap(),
-              TextField(
-                controller: weight,
-                keyboardType: const TextInputType.numberWithOptions(
-                  decimal: true,
-                ),
-                decoration: InputDecoration(
-                  labelText: 'Weight (${c.settings.unit})',
-                  errorText: error,
-                ),
-              ),
-            ],
-          ),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.pop(ctx),
-              child: const Text('Cancel'),
-            ),
-            if (live && entry.sets.length > 1)
-              TextButton(
-                onPressed: () {
-                  entry.sets.removeAt(i);
-                  onChanged();
-                  Navigator.pop(ctx);
-                },
-                child: const Text('Remove set'),
-              ),
-            FilledButton(
-              onPressed: () {
-                final r = int.tryParse(reps.text);
-                final w = double.tryParse(weight.text.replaceAll(',', '.'));
-                if (r == null ||
-                    r < 1 ||
-                    r > 9999 ||
-                    w == null ||
-                    !w.isFinite ||
-                    w < 0 ||
-                    w > 100000) {
-                  setState(
-                    () => error =
-                        'Enter positive reps and a valid weight (0 or more).',
-                  );
-                  return;
-                }
-                s.reps = r;
-                s.kg = canonicalWeight(w, c.settings.pounds);
-                onChanged();
-                Navigator.pop(ctx);
-              },
-              child: const Text('Save'),
             ),
           ],
         ),
@@ -1492,7 +1453,7 @@ class _ExerciseLibraryState extends State<ExerciseLibrary> {
                 e.name,
                 style: const TextStyle(fontWeight: FontWeight.w800),
               ),
-              subtitle: Text(e.muscles.join(' · ')),
+              subtitle: Text('${e.type.label} · ${e.muscles.join(' · ')}'),
               trailing: Icon(widget.picking ? Icons.add : Icons.chevron_right),
               onTap: () {
                 if (widget.picking) {
@@ -1549,6 +1510,7 @@ class _ExerciseEditorState extends State<ExerciseEditor> {
   final selected = <String>{};
   late List<String> muscles;
   bool leave = false;
+  ExerciseType type = ExerciseType.strength;
   String? error;
   @override
   void initState() {
@@ -1603,6 +1565,14 @@ class _ExerciseEditorState extends State<ExerciseEditor> {
                 hintText: 'e.g. Landmine press',
                 errorText: error,
               ),
+            ),
+            DropdownButtonFormField<ExerciseType>(
+              initialValue: type,
+              decoration: const InputDecoration(labelText: 'Exercise type'),
+              items: ExerciseType.values
+                  .map((t) => DropdownMenuItem(value: t, child: Text(t.label)))
+                  .toList(),
+              onChanged: (v) => setState(() => type = v!),
             ),
             const Section('How to perform'),
             TextField(
@@ -1669,6 +1639,7 @@ class _ExerciseEditorState extends State<ExerciseEditor> {
                 }
                 final e = Exercise(
                   id: newId(),
+                  type: type,
                   name: title,
                   description: description.text.trim(),
                   muscles: selected.toList(),
@@ -2046,7 +2017,13 @@ class WorkoutDetails extends StatelessWidget {
                       Padding(
                         padding: const EdgeInsets.symmetric(vertical: 4),
                         child: Text(
-                          '${s.reps} reps × ${number(displayWeight(s.kg, c.settings.pounds))} ${c.settings.unit}',
+                          e.type == ExerciseType.strength
+                              ? '${s.reps} reps × ${number(displayWeight(s.kg, c.settings.pounds))} ${c.settings.unit}'
+                              : '${clock(s.seconds)} · ${e.type == ExerciseType.treadmill
+                                    ? '${number(s.incline)}% incline'
+                                    : e.type == ExerciseType.bike
+                                    ? 'Level ${number(s.resistance)}'
+                                    : '${number(displayWeight(s.kg, c.settings.pounds))} ${c.settings.unit}'}',
                         ),
                       ),
                   ],
@@ -2225,5 +2202,98 @@ class SettingsView extends StatelessWidget {
         style: TextStyle(fontSize: 12),
       ),
     ],
+  );
+}
+
+class InlineSetValue extends StatefulWidget {
+  final String value;
+  final bool duration, positiveInteger;
+  final ValueChanged<double> onValue;
+  const InlineSetValue({
+    super.key,
+    required this.value,
+    this.duration = false,
+    this.positiveInteger = false,
+    required this.onValue,
+  });
+  @override
+  State<InlineSetValue> createState() => _InlineSetValueState();
+}
+
+class _InlineSetValueState extends State<InlineSetValue> {
+  late final TextEditingController text = TextEditingController(
+    text: widget.value,
+  );
+  final focus = FocusNode();
+  String? error;
+  @override
+  void initState() {
+    super.initState();
+    focus.addListener(() {
+      if (!focus.hasFocus) commit();
+    });
+  }
+
+  void commit() {
+    final raw = text.text.replaceAll(',', '.');
+    double? value;
+    if (widget.duration) {
+      final parts = raw.split(':');
+      if (parts.length == 2) {
+        final m = int.tryParse(parts[0]), sec = int.tryParse(parts[1]);
+        if (m != null && m >= 0 && sec != null && sec >= 0 && sec < 60) {
+          value = (m * 60 + sec).toDouble();
+        }
+      }
+    } else {
+      value = double.tryParse(raw);
+    }
+    final valid =
+        value != null &&
+        value.isFinite &&
+        value >= 0 &&
+        (!widget.positiveInteger ||
+            (value > 0 && value == value.roundToDouble()));
+    setState(
+      () => error = valid
+          ? null
+          : widget.duration
+          ? 'Use m:ss'
+          : 'Invalid value',
+    );
+    if (valid) widget.onValue(value);
+  }
+
+  @override
+  void didUpdateWidget(covariant InlineSetValue old) {
+    super.didUpdateWidget(old);
+    if (!focus.hasFocus && error == null) text.text = widget.value;
+  }
+
+  @override
+  void dispose() {
+    focus.dispose();
+    text.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => TextField(
+    controller: text,
+    focusNode: focus,
+    textAlign: TextAlign.center,
+    keyboardType: widget.duration
+        ? TextInputType.datetime
+        : const TextInputType.numberWithOptions(decimal: true),
+    onTap: () => text.selection = TextSelection(
+      baseOffset: 0,
+      extentOffset: text.text.length,
+    ),
+    onChanged: (_) => commit(),
+    onSubmitted: (_) => focus.unfocus(),
+    decoration: InputDecoration(
+      errorText: error,
+      contentPadding: const EdgeInsets.symmetric(horizontal: 4, vertical: 12),
+    ),
   );
 }
