@@ -36,13 +36,16 @@ class SqliteRepository implements AppRepository {
       final data = AppData.fromJson(
         jsonDecode(rows.first['document'] as String),
       );
-      if (addTypedExercises(data)) {
+      if (!data.typedExercisesMigrated) {
+        addTypedExercises(data);
+        data.typedExercisesMigrated = true;
         await save(data);
       }
       return data;
     }
     final data = AppData.seed();
     addTypedExercises(data);
+    data.typedExercisesMigrated = true;
     await save(data);
     return data;
   }

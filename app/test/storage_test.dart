@@ -51,6 +51,23 @@ void main() {
     await repo.close();
     await dir.delete(recursive: true);
   });
+
+  test('deleted builtin typed exercises stay deleted after reopen', () async {
+    final dir = await Directory.systemTemp.createTemp('gymapp-test-');
+    final file = '${dir.path}/gym.db';
+    var repo = await SqliteRepository.open(databasePath: file);
+    final data = await repo.load();
+    expect(data.exercises.any((e) => e.id == 'builtin-wall-sit'), isTrue);
+    data.exercises.removeWhere((e) => e.id == 'builtin-wall-sit');
+    await repo.save(data);
+    await repo.close();
+
+    repo = await SqliteRepository.open(databasePath: file);
+    final restored = await repo.load();
+    expect(restored.exercises.any((e) => e.id == 'builtin-wall-sit'), isFalse);
+    await repo.close();
+    await dir.delete(recursive: true);
+  });
 }
 
 class _CountingSqliteRepository extends SqliteRepository {

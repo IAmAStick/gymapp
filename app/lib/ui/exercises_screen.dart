@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import '../controller.dart';
@@ -96,21 +97,7 @@ class _ExerciseLibraryState extends State<ExerciseLibrary> {
                 if (widget.picking) {
                   Navigator.pop(context, e);
                 } else {
-                  showDialog(
-                    context: context,
-                    builder: (ctx) => AlertDialog(
-                      title: Text(e.name),
-                      content: Text(
-                        '${e.muscles.join(' · ')}\n\n${e.description}',
-                      ),
-                      actions: [
-                        TextButton(
-                          onPressed: () => Navigator.pop(ctx),
-                          child: const Text('Close'),
-                        ),
-                      ],
-                    ),
-                  );
+                  _showDetails(e);
                 }
               },
             ),
@@ -119,6 +106,49 @@ class _ExerciseLibraryState extends State<ExerciseLibrary> {
         ],
       ],
     );
+  }
+
+  Future<void> _showDetails(Exercise e) async {
+    final details = [
+      '${e.type.label} · ${e.muscles.join(' · ')}',
+      if (e.description.isNotEmpty) e.description,
+    ].join('\n\n');
+    final choice = await showDialog<String>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: Text(e.name),
+        content: Text(details),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(ctx, 'delete'),
+            child: const Text('Delete'),
+          ),
+          TextButton(
+            onPressed: () => Navigator.pop(ctx, 'edit'),
+            child: const Text('Edit'),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(ctx),
+            child: const Text('Close'),
+          ),
+        ],
+      ),
+    );
+    if (!mounted) return;
+    if (choice == 'edit') {
+      await edit(e);
+    } else if (choice == 'delete') {
+      if (await confirm(
+        context,
+        'Delete exercise?',
+        'Saved workouts and templates will keep their existing entries.',
+        yes: 'Delete',
+      )) {
+        widget.c.data.exercises.removeWhere((item) => item.id == e.id);
+        await widget.c.save();
+        if (mounted) setState(() {});
+      }
+    }
   }
 
   Future<void> create() async {
@@ -133,26 +163,48 @@ class _ExerciseLibraryState extends State<ExerciseLibrary> {
       setState(() {});
     }
   }
+
+  Future<void> edit(Exercise original) async {
+    await Navigator.push<Exercise>(
+      context,
+      MaterialPageRoute(
+        builder: (_) => ExerciseEditor(c: widget.c, original: original),
+      ),
+    );
+    if (mounted) setState(() {});
+  }
 }
 
 class ExerciseEditor extends StatefulWidget {
   final GymController c;
-  const ExerciseEditor({super.key, required this.c});
+  final Exercise? original;
+  const ExerciseEditor({super.key, required this.c, this.original});
   @override
   State<ExerciseEditor> createState() => _ExerciseEditorState();
 }
 
 class _ExerciseEditorState extends State<ExerciseEditor> {
-  final name = TextEditingController(), description = TextEditingController();
-  final selected = <String>{};
+  late final TextEditingController name, description;
+  late final Set<String> selected;
   late List<String> muscles;
   bool leave = false;
-  ExerciseType type = ExerciseType.strength;
+  late ExerciseType type;
   String? error;
+
+  bool get isEditing => widget.original != null;
+
   @override
   void initState() {
     super.initState();
-    muscles = List.from(widget.c.data.muscles);
+    final original = widget.original;
+    name = TextEditingController(text: original?.name ?? '');
+    description = TextEditingController(text: original?.description ?? '');
+    type = original?.type ?? ExerciseType.strength;
+    selected = Set<String>.from(original?.muscles ?? const []);
+    muscles = List<String>.from(widget.c.data.muscles);
+    for (final m in selected) {
+      if (!muscles.contains(m)) muscles.add(m);
+    }
   }
 
   @override
@@ -162,14 +214,28 @@ class _ExerciseEditorState extends State<ExerciseEditor> {
     super.dispose();
   }
 
+  bool get _hasUnsavedChanges {
+    final original = widget.original;
+    if (original == null) {
+      return name.text.isNotEmpty ||
+          description.text.isNotEmpty ||
+          selected.isNotEmpty ||
+          type != ExerciseType.strength;
+    }
+    return name.text.trim() != original.name ||
+        description.text.trim() != original.description ||
+        type != original.type ||
+        !setEquals(selected, original.muscles.toSet());
+  }
+
   Future<void> exit() async {
-    if ((name.text.isNotEmpty ||
-            description.text.isNotEmpty ||
-            selected.isNotEmpty) &&
+    if (_hasUnsavedChanges &&
         !await confirm(
           context,
-          'Discard exercise?',
-          'Your new exercise has not been saved.',
+          isEditing ? 'Discard changes?' : 'Discard exercise?',
+          isEditing
+              ? 'Your exercise changes have not been saved.'
+              : 'Your new exercise has not been saved.',
         )) {
       return;
     }
@@ -188,7 +254,7 @@ class _ExerciseEditorState extends State<ExerciseEditor> {
     child: Scaffold(
       appBar: AppBar(
         leading: BackButton(onPressed: exit),
-        title: const Text('New exercise'),
+        title: Text(isEditing ? 'Edit exercise' : 'New exercise'),
       ),
       body: SafeArea(
         child: ListView(
@@ -266,22 +332,35 @@ class _ExerciseEditorState extends State<ExerciseEditor> {
                   );
                   return;
                 }
+                final original = widget.original;
                 if (widget.c.data.exercises.any(
-                  (e) => e.name.toLowerCase() == title.toLowerCase(),
+                  (e) =>
+                      e.id != original?.id &&
+                      e.name.toLowerCase() == title.toLowerCase(),
                 )) {
                   setState(
                     () => error = 'An exercise with this name already exists.',
                   );
                   return;
                 }
-                final e = Exercise(
-                  id: newId(),
-                  type: type,
-                  name: title,
-                  description: description.text.trim(),
-                  muscles: selected.toList(),
-                );
-                widget.c.data.exercises.add(e);
+                final Exercise saved;
+                if (original != null) {
+                  original
+                    ..name = title
+                    ..type = type
+                    ..description = description.text.trim()
+                    ..muscles = selected.toList();
+                  saved = original;
+                } else {
+                  saved = Exercise(
+                    id: newId(),
+                    type: type,
+                    name: title,
+                    description: description.text.trim(),
+                    muscles: selected.toList(),
+                  );
+                  widget.c.data.exercises.add(saved);
+                }
                 for (final m in selected) {
                   if (!widget.c.data.muscles.contains(m)) {
                     widget.c.data.muscles.add(m);
@@ -290,12 +369,35 @@ class _ExerciseEditorState extends State<ExerciseEditor> {
                 await widget.c.save();
                 if (context.mounted) {
                   setState(() => leave = true);
-                  Navigator.pop(context, e);
+                  Navigator.pop(context, saved);
                 }
               },
               icon: Icons.check,
               limeStyle: true,
             ),
+            if (isEditing) ...[
+              gap(8),
+              TextButton(
+                onPressed: () async {
+                  if (await confirm(
+                    context,
+                    'Delete exercise?',
+                    'Saved workouts and templates will keep their existing entries.',
+                    yes: 'Delete',
+                  )) {
+                    widget.c.data.exercises.removeWhere(
+                      (e) => e.id == widget.original!.id,
+                    );
+                    await widget.c.save();
+                    if (context.mounted) {
+                      setState(() => leave = true);
+                      Navigator.pop(context);
+                    }
+                  }
+                },
+                child: const Text('Delete exercise'),
+              ),
+            ],
           ],
         ),
       ),

@@ -101,4 +101,41 @@ void main() {
     }
     await tester.pumpWidget(const SizedBox());
   });
+  testWidgets('edit and delete an exercise in the library', (tester) async {
+    tester.view.physicalSize = const Size(448, 998);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    final c = GymController(MemoryRepository(), FakeAlerts(), AppData.seed());
+    await tester.pumpWidget(MainApp(controller: c));
+    await tester.tap(find.text('Exercises').last);
+    await tester.pumpAndSettle();
+
+    // Open details and edit Barbell bench press.
+    await tester.tap(find.text('Barbell bench press'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Edit'));
+    await tester.pumpAndSettle();
+    expect(find.text('Edit exercise'), findsOneWidget);
+    await tester.enterText(find.byType(TextField).first, 'Flat bench press');
+    await tester.tap(find.text('Save exercise'));
+    await tester.pumpAndSettle();
+
+    expect(c.data.exercises.first.name, 'Flat bench press');
+    // Existing template snapshot remains unchanged.
+    expect(c.data.plans.first.entries.first.name, 'Barbell bench press');
+
+    // Open details and delete the edited exercise.
+    await tester.tap(find.text('Flat bench press'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Delete'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Delete'));
+    await tester.pumpAndSettle();
+
+    expect(c.data.exercises.any((e) => e.id == 'exercise-0'), isFalse);
+    expect(c.data.plans.first.entries.first.name, 'Barbell bench press');
+    expect(tester.takeException(), isNull);
+    await tester.pumpWidget(const SizedBox());
+  });
 }

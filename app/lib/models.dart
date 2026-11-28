@@ -247,6 +247,7 @@ class AppData {
   List<String> muscles;
   Workout? active;
   Settings settings;
+  bool typedExercisesMigrated;
   AppData({
     required this.exercises,
     required this.plans,
@@ -254,6 +255,7 @@ class AppData {
     required this.muscles,
     required this.settings,
     this.active,
+    this.typedExercisesMigrated = false,
   });
   Map<String, dynamic> toJson() => {
     'exercises': exercises.map((e) => e.toJson()).toList(),
@@ -262,6 +264,7 @@ class AppData {
     'muscles': muscles,
     'active': active?.toJson(),
     'settings': settings.toJson(),
+    'typedExercisesMigrated': typedExercisesMigrated,
   };
   factory AppData.fromJson(Map<String, dynamic> j) => AppData(
     exercises: (j['exercises'] as List)
@@ -272,6 +275,7 @@ class AppData {
     muscles: List<String>.from(j['muscles']),
     active: j['active'] == null ? null : Workout.fromJson(j['active']),
     settings: Settings.fromJson(j['settings']),
+    typedExercisesMigrated: j['typedExercisesMigrated'] == true,
   );
   factory AppData.seed() {
     const names = [
