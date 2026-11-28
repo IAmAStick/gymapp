@@ -78,9 +78,27 @@ void main() {
         ),
       ),
     );
-    await tester.enterText(find.byType(TextField), '2:15');
+    await tester.enterText(find.byType(TextField), '45');
+    expect(find.text('0:45'), findsOneWidget);
+    expect(saved, 45);
+    // Typing 90 saves 90s and converts 0:90 -> 1:30 when finalized.
+    await tester.enterText(find.byType(TextField), '90');
+    await tester.pump();
+    expect(find.text('0:90'), findsOneWidget);
+    expect(find.text('Use m:ss'), findsNothing);
+    expect(saved, 90);
+    await tester.testTextInput.receiveAction(TextInputAction.done);
+    await tester.pump();
+    expect(find.text('1:30'), findsOneWidget);
+    expect(saved, 90);
+    await tester.enterText(find.byType(TextField), '215');
+    expect(find.text('2:15'), findsOneWidget);
     expect(saved, 135);
-    await tester.enterText(find.byType(TextField), '2:99');
+    // 3+ digit invalid seconds (e.g. 2:99) flags on Done without overwriting saved.
+    await tester.enterText(find.byType(TextField), '299');
+    await tester.pump();
+    expect(find.text('Use m:ss'), findsNothing);
+    await tester.testTextInput.receiveAction(TextInputAction.done);
     await tester.pump();
     expect(find.text('Use m:ss'), findsOneWidget);
     expect(saved, 135);

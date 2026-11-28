@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 import '../controller.dart';
 import '../models.dart';
@@ -393,19 +394,36 @@ class _InlineSetValueState extends State<InlineSetValue> {
   void initState() {
     super.initState();
     focus.addListener(() {
-      if (!focus.hasFocus) commit();
+      if (!focus.hasFocus) commit(finalize: true);
     });
   }
 
-  void commit() {
+  void commit({bool finalize = false}) {
     final raw = text.text.replaceAll(',', '.');
     double? value;
+    bool pendingMidTyping = false;
     if (widget.duration) {
       final parts = raw.split(':');
       if (parts.length == 2) {
         final m = int.tryParse(parts[0]), sec = int.tryParse(parts[1]);
-        if (m != null && m >= 0 && sec != null && sec >= 0 && sec < 60) {
-          value = (m * 60 + sec).toDouble();
+        if (m != null && m >= 0 && sec != null && sec >= 0 && sec < 100) {
+          if (sec < 60) {
+            value = (m * 60 + sec).toDouble();
+          } else if (m == 0) {
+            // 2-digit seconds (e.g. 90 -> 1:30 on finalize).
+            value = sec.toDouble();
+            if (finalize) {
+              final normalized =
+                  '${sec ~/ 60}:${(sec % 60).toString().padLeft(2, '0')}';
+              text.value = TextEditingValue(
+                text: normalized,
+                selection: TextSelection.collapsed(offset: normalized.length),
+              );
+            }
+          } else if (!finalize) {
+            // Allow transient 3+ digit states like 1:90 while typing 19:00.
+            pendingMidTyping = true;
+          }
         }
       }
     } else {
@@ -417,12 +435,14 @@ class _InlineSetValueState extends State<InlineSetValue> {
         value >= 0 &&
         (!widget.positiveInteger ||
             (value > 0 && value == value.roundToDouble()));
+    final showError =
+        !valid && !pendingMidTyping && (!widget.duration || finalize);
     setState(
-      () => error = valid
-          ? null
-          : widget.duration
-          ? 'Use m:ss'
-          : 'Invalid value',
+      () => error = showError
+          ? widget.duration
+                ? 'Use m:ss'
+                : 'Invalid value'
+          : null,
     );
     if (valid) widget.onValue(value);
   }
@@ -446,8 +466,9 @@ class _InlineSetValueState extends State<InlineSetValue> {
     focusNode: focus,
     textAlign: TextAlign.center,
     keyboardType: widget.duration
-        ? TextInputType.datetime
+        ? TextInputType.number
         : const TextInputType.numberWithOptions(decimal: true),
+    inputFormatters: widget.duration ? [_DurationInputFormatter()] : null,
     onTap: () => text.selection = TextSelection(
       baseOffset: 0,
       extentOffset: text.text.length,
@@ -459,4 +480,27 @@ class _InlineSetValueState extends State<InlineSetValue> {
       contentPadding: const EdgeInsets.symmetric(horizontal: 4, vertical: 12),
     ),
   );
+}
+
+class _DurationInputFormatter extends TextInputFormatter {
+  @override
+  TextEditingValue formatEditUpdate(
+    TextEditingValue oldValue,
+    TextEditingValue newValue,
+  ) {
+    final digits = newValue.text
+        .replaceAll(RegExp(r'\D'), '')
+        .replaceFirst(RegExp(r'^0+'), '');
+    final clamped = digits.length > 5
+        ? digits.substring(digits.length - 5)
+        : digits;
+    final padded = clamped.padLeft(3, '0');
+    final minutes = padded.substring(0, padded.length - 2);
+    final seconds = padded.substring(padded.length - 2);
+    final formatted = '$minutes:$seconds';
+    return TextEditingValue(
+      text: formatted,
+      selection: TextSelection.collapsed(offset: formatted.length),
+    );
+  }
 }
