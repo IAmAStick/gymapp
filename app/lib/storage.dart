@@ -36,8 +36,9 @@ class SqliteRepository implements AppRepository {
       final data = AppData.fromJson(
         jsonDecode(rows.first['document'] as String),
       );
-      addTypedExercises(data);
-      await save(data);
+      if (addTypedExercises(data)) {
+        await save(data);
+      }
       return data;
     }
     final data = AppData.seed();
@@ -59,14 +60,19 @@ class SqliteRepository implements AppRepository {
   Future<void> close() => db.close();
 }
 
-void addTypedExercises(AppData data) {
+bool addTypedExercises(AppData data) {
+  var changed = false;
   // Retire only the seeded library item; preserve template and workout snapshots.
+  final beforeCount = data.exercises.length;
   data.exercises.removeWhere(
     (e) =>
         e.id == 'exercise-16' &&
         e.name == 'Plank' &&
         e.type == ExerciseType.strength,
   );
+  if (data.exercises.length != beforeCount) {
+    changed = true;
+  }
   for (final spec in [
     ('timed-plank', 'Plank (timed)', ExerciseType.timedHold),
     ('wall-sit', 'Wall sit', ExerciseType.timedHold),
@@ -83,6 +89,8 @@ void addTypedExercises(AppData data) {
           muscles: [spec.$1 == 'timed-plank' ? 'Core' : 'Legs'],
         ),
       );
+      changed = true;
     }
   }
+  return changed;
 }

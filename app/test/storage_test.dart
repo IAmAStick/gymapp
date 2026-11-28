@@ -34,4 +34,32 @@ void main() {
     await repo.close();
     await dir.delete(recursive: true);
   });
+
+  test('SQLite load skips writing when already up to date', () async {
+    final dir = await Directory.systemTemp.createTemp('gymapp-test-');
+    final file = '${dir.path}/gym.db';
+    var base = await SqliteRepository.open(databasePath: file);
+    var repo = _CountingSqliteRepository(base.db);
+    await repo.load();
+    expect(repo.saveCount, 1);
+    await repo.close();
+
+    base = await SqliteRepository.open(databasePath: file);
+    repo = _CountingSqliteRepository(base.db);
+    await repo.load();
+    expect(repo.saveCount, 0);
+    await repo.close();
+    await dir.delete(recursive: true);
+  });
+}
+
+class _CountingSqliteRepository extends SqliteRepository {
+  int saveCount = 0;
+  _CountingSqliteRepository(super.db);
+
+  @override
+  Future<void> save(AppData data) {
+    saveCount++;
+    return super.save(data);
+  }
 }

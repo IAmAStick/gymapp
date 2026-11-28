@@ -13,8 +13,8 @@ void main() {
     final legacy = data.exercises.first.toJson()..remove('type');
     expect(Exercise.fromJson(legacy).type, ExerciseType.strength);
     final count = data.exercises.length;
-    addTypedExercises(data);
-    addTypedExercises(data);
+    expect(addTypedExercises(data), isTrue);
+    expect(addTypedExercises(data), isFalse);
     expect(data.exercises.length, count + 3);
     expect(data.exercises.any((e) => e.id == 'exercise-16'), isFalse);
     expect(data.exercises.any((e) => e.id == 'builtin-timed-plank'), isTrue);
